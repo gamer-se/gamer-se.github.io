@@ -45,3 +45,17 @@ footer a{color:var(--mu)}
 .doc{max-width:760px}.doc h1{font-size:clamp(34px,4.6vw,52px)}.doc h2{font-size:24px;margin-top:34px}
 @media (max-width:860px){.hero,.two{grid-template-columns:1fr}.thumb{max-width:420px}.toc{columns:1}}
 @media (max-width:520px){.thumb{max-width:280px}body{font-size:16px}.wrap{padding:20px 16px 40px}.btn{width:100%;justify-content:center}.lead{font-size:17px}}
+/* контакты на страницах /files */
+.top nav{display:flex;gap:18px;flex-wrap:wrap;justify-content:flex-end}
+.cl-lead{margin:0 0 16px;color:var(--mu);max-width:40em}
+.cl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.cl li{background:var(--card);border:1px solid var(--ln);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.cl .k{font:700 13px/1.2 "Fira XC","Fira Sans",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mu)}
+.cl a{font-weight:700;font-size:18px;line-height:1.3;text-decoration:none;overflow-wrap:anywhere}
+.cl a.sm{font-size:15px}
+.cl a:hover,.cl a:focus-visible{text-decoration:underline}
+.cl small{font-size:14px;color:var(--mu)}
+.cl .row{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}
+.contacts .fn{font-size:13px;color:var(--mu);margin:12px 0 0}
+@media (max-width:860px){.cl{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.cl{grid-template-columns:1fr}}
