@@ -16,6 +16,8 @@
 <style>
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .card{background:var(--card);border:1px solid var(--ln);border-radius:16px;padding:14px 16px 18px;display:flex;flex-direction:column}
+.card{scroll-margin-top:16px}
+.card:target{outline:3px solid var(--gold);outline-offset:3px}
 .cv{display:block;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--bg);margin-bottom:14px}
 .cv img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
 .card h3{font:700 21px/1.15 "Fira XC","Fira Sans",sans-serif;margin:0 0 8px}
@@ -45,42 +47,42 @@
     <section>
       <h2>Нейросети: приватность</h2>
       <div class="grid">
-      <article class="card">
+      <article class="card" id="privacy-chatgpt">
         <a class="cv" href="https://disk.yandex.ru/i/xKHRD2bCefMzqA" data-goal="download" data-doc="privacy-chatgpt" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/files/privacy-chatgpt/page-01.jpg" alt="" loading="lazy"></a>
         <h3>Приватность ChatGPT</h3>
         <p class="d">Что сервис хранит, как отключить обучение и память, как защитить аккаунт и что нельзя отправлять. Плюс настройки GigaChat и Алисы.</p>
         <p class="m">40 стр. · PDF, 8,4 МБ · сведения на 09.11.2026</p>
         <div class="acts"><a class="btn sm" href="https://disk.yandex.ru/i/xKHRD2bCefMzqA" data-goal="download" data-doc="privacy-chatgpt" rel="noopener">Скачать PDF</a><a class="more" href="/files/privacy-chatgpt/">Подробнее</a></div>
       </article>
-      <article class="card">
+      <article class="card" id="privacy-claude">
         <a class="cv" href="https://disk.yandex.ru/i/GxgatUmdlrkfUQ" data-goal="download" data-doc="privacy-claude" rel="noopener" tabindex="-1" aria-hidden="true"><img src="covers/privacy-claude.jpg" alt="" loading="lazy"></a>
         <h3>Приватность Claude</h3>
         <p class="d">Шпаргалка: что сервис собирает и сколько хранит, настройки приватности по шагам, защита аккаунта, что нельзя отправлять, чек-лист на 5 минут.</p>
         <p class="m">6 стр. · PDF, 0,5 МБ · сведения на 26.10.2026</p>
         <div class="acts"><a class="btn sm" href="https://disk.yandex.ru/i/GxgatUmdlrkfUQ" data-goal="download" data-doc="privacy-claude" rel="noopener">Скачать PDF</a></div>
       </article>
-      <article class="card">
+      <article class="card" id="privacy-gemini">
         <a class="cv" href="https://disk.yandex.ru/i/0Cm8jnSuqp99Xg" data-goal="download" data-doc="privacy-gemini" rel="noopener" tabindex="-1" aria-hidden="true"><img src="covers/privacy-gemini.jpg" alt="" loading="lazy"></a>
         <h3>Приватность Gemini</h3>
         <p class="d">Шпаргалка: что сервис собирает и сколько хранит, настройки приватности по шагам, защита аккаунта, что нельзя отправлять, чек-лист на 5 минут.</p>
         <p class="m">7 стр. · PDF, 0,5 МБ · сведения на 26.10.2026</p>
         <div class="acts"><a class="btn sm" href="https://disk.yandex.ru/i/0Cm8jnSuqp99Xg" data-goal="download" data-doc="privacy-gemini" rel="noopener">Скачать PDF</a></div>
       </article>
-      <article class="card">
+      <article class="card" id="privacy-notebooklm">
         <a class="cv" href="https://disk.yandex.ru/i/DlF9bXTCngQxfg" data-goal="download" data-doc="privacy-notebooklm" rel="noopener" tabindex="-1" aria-hidden="true"><img src="covers/privacy-notebooklm.jpg" alt="" loading="lazy"></a>
         <h3>Приватность NotebookLM</h3>
         <p class="d">Шпаргалка: что сервис собирает и сколько хранит, настройки приватности по шагам, защита аккаунта, что нельзя отправлять, чек-лист на 5 минут.</p>
         <p class="m">6 стр. · PDF, 0,5 МБ · сведения на 26.10.2026</p>
         <div class="acts"><a class="btn sm" href="https://disk.yandex.ru/i/DlF9bXTCngQxfg" data-goal="download" data-doc="privacy-notebooklm" rel="noopener">Скачать PDF</a></div>
       </article>
-      <article class="card">
+      <article class="card" id="privacy-perplexity">
         <a class="cv" href="https://disk.yandex.ru/i/BsR7bvaGD-bd7g" data-goal="download" data-doc="privacy-perplexity" rel="noopener" tabindex="-1" aria-hidden="true"><img src="covers/privacy-perplexity.jpg" alt="" loading="lazy"></a>
         <h3>Приватность Perplexity</h3>
         <p class="d">Шпаргалка: что сервис собирает и сколько хранит, настройки приватности по шагам, защита аккаунта, что нельзя отправлять, чек-лист на 5 минут.</p>
         <p class="m">6 стр. · PDF, 0,5 МБ · сведения на 26.10.2026</p>
         <div class="acts"><a class="btn sm" href="https://disk.yandex.ru/i/BsR7bvaGD-bd7g" data-goal="download" data-doc="privacy-perplexity" rel="noopener">Скачать PDF</a></div>
       </article>
-      <article class="card">
+      <article class="card" id="privacy-elevenlabs">
         <a class="cv" href="https://disk.yandex.ru/i/1dwEVvQ37RPzUw" data-goal="download" data-doc="privacy-elevenlabs" rel="noopener" tabindex="-1" aria-hidden="true"><img src="covers/privacy-elevenlabs.jpg" alt="" loading="lazy"></a>
         <h3>Приватность ElevenLabs</h3>
         <p class="d">Шпаргалка о сервисе озвучки и клонирования голоса: что сервис собирает и сколько хранит, настройки приватности по шагам, защита аккаунта, что нельзя отправлять, чек-лист на 5 минут.</p>
@@ -92,35 +94,35 @@
     <section>
       <h2>Нейросети: коннекторы и навыки</h2>
       <div class="grid">
-      <article class="card">
+      <article class="card" id="claude-connectors">
         <a class="cv" href="https://disk.yandex.ru/i/5zjJxypydzde2g" data-goal="download" data-doc="claude-connectors" rel="noopener" tabindex="-1" aria-hidden="true"><img src="covers/claude-connectors.jpg" alt="" loading="lazy" style="object-position:50% 100%"></a>
         <h3>100 коннекторов для Claude</h3>
         <p class="d">Как подключить Claude к почте, календарю, Notion, Google Диску и рабочим сервисам: что делает каждый коннектор, как его установить и что важно знать в России.</p>
         <p class="m">235 стр. · PDF, 9,9 МБ · сведения на 10.11.2026</p>
         <div class="acts"><a class="btn sm" href="https://disk.yandex.ru/i/5zjJxypydzde2g" data-goal="download" data-doc="claude-connectors" rel="noopener">Скачать PDF</a></div>
       </article>
-      <article class="card">
+      <article class="card" id="claude-skills">
         <a class="cv" href="https://disk.yandex.ru/i/w7gW3JHUqAnidQ" data-goal="download" data-doc="claude-skills" rel="noopener" tabindex="-1" aria-hidden="true"><img src="covers/claude-skills.jpg" alt="" loading="lazy" style="object-position:50% 100%"></a>
         <h3>142 навыка для Claude</h3>
         <p class="d">Готовые инструкции (skills), чтобы не объяснять Claude одну и ту же задачу каждый раз: что делает навык, кому он полезен и как его установить.</p>
         <p class="m">323 стр. · PDF, 12,9 МБ · сведения на 10.11.2026</p>
         <div class="acts"><a class="btn sm" href="https://disk.yandex.ru/i/w7gW3JHUqAnidQ" data-goal="download" data-doc="claude-skills" rel="noopener">Скачать PDF</a></div>
       </article>
-      <article class="card">
+      <article class="card" id="perplexity-connectors">
         <a class="cv" href="https://disk.yandex.ru/i/jd_cflUZJjTeog" data-goal="download" data-doc="perplexity-connectors" rel="noopener" tabindex="-1" aria-hidden="true"><img src="covers/perplexity-connectors.jpg" alt="" loading="lazy" style="object-position:50% 100%"></a>
         <h3>100 коннекторов для Perplexity</h3>
         <p class="d">Как дать Perplexity искать в почте, календаре, Notion и рабочих системах наравне с интернетом: назначение и установка каждого коннектора.</p>
         <p class="m">235 стр. · PDF, 9,7 МБ · сведения на 10.11.2026</p>
         <div class="acts"><a class="btn sm" href="https://disk.yandex.ru/i/jd_cflUZJjTeog" data-goal="download" data-doc="perplexity-connectors" rel="noopener">Скачать PDF</a></div>
       </article>
-      <article class="card">
+      <article class="card" id="perplexity-skills">
         <a class="cv" href="https://disk.yandex.ru/i/lWgW6fZyioYXEg" data-goal="download" data-doc="perplexity-skills" rel="noopener" tabindex="-1" aria-hidden="true"><img src="covers/perplexity-skills.jpg" alt="" loading="lazy" style="object-position:50% 100%"></a>
         <h3>150 навыков для Perplexity</h3>
         <p class="d">Инструкции для режима Computer: Perplexity сам делит задачу между помощниками, ищет источники и оформляет результат. Что умеет каждый навык и как его установить.</p>
         <p class="m">338 стр. · PDF, 13,4 МБ · сведения на 10.11.2026</p>
         <div class="acts"><a class="btn sm" href="https://disk.yandex.ru/i/lWgW6fZyioYXEg" data-goal="download" data-doc="perplexity-skills" rel="noopener">Скачать PDF</a></div>
       </article>
-      <article class="card">
+      <article class="card" id="local-vs-cloud-ai">
         <a class="cv" href="https://disk.yandex.ru/i/CT-3aItdthyFKg" data-goal="download" data-doc="local-vs-cloud-ai" rel="noopener" tabindex="-1" aria-hidden="true"><img src="covers/local-vs-cloud-ai.jpg" alt="" loading="lazy" style="object-position:50% 100%"></a>
         <h3>Свой ИИ на компьютере или облачный сервис</h3>
         <p class="d">Что поручить ИИ в офисной работе, какие сервисы доступны в России, какие данные нельзя отдавать в облако, какое оборудование купить и сколько оно стоит.</p>
@@ -132,35 +134,35 @@
     <section>
       <h2>Нейросети в работе и авторам</h2>
       <div class="grid">
-      <article class="card">
+      <article class="card" id="prompt-engineering">
         <a class="cv" href="https://disk.yandex.ru/i/lJVGjaXabM6Upg" data-goal="download" data-doc="prompt-engineering" rel="noopener" tabindex="-1" aria-hidden="true"><img src="covers/prompt-engineering.jpg" alt="" loading="lazy" style="object-position:50% 100%"></a>
         <h3>Промпт-инжиниринг для документов</h3>
         <p class="d">Как ставить задачу нейросети, чтобы получить выверенный справочник, обзор или презентацию: свод правил автора, каркас промпта, 10 промптов с разбором каждой строки, цены и расход токенов.</p>
         <p class="m">60 стр. · PDF, 11,9 МБ · сведения на 11.11.2026</p>
         <div class="acts"><a class="btn sm" href="https://disk.yandex.ru/i/lJVGjaXabM6Upg" data-goal="download" data-doc="prompt-engineering" rel="noopener">Скачать PDF</a></div>
       </article>
-      <article class="card">
+      <article class="card" id="vibe-coding">
         <a class="cv" href="https://disk.yandex.ru/i/FXtWoNnBHuEBDQ" data-goal="download" data-doc="vibe-coding" rel="noopener" tabindex="-1" aria-hidden="true"><img src="covers/vibe-coding.jpg" alt="" loading="lazy" style="object-position:50% 100%"></a>
         <h3>Вайб-кодинг</h3>
         <p class="d">Как собирать сайты, ботов и веб-сервисы словами, без написания кода: Lovable, Claude Code и Cursor, 10 промптов с разбором каждой строки, коннекторы, скиллы, безопасность.</p>
         <p class="m">64 стр. · PDF, 11,7 МБ · сведения на 11.11.2026</p>
         <div class="acts"><a class="btn sm" href="https://disk.yandex.ru/i/FXtWoNnBHuEBDQ" data-goal="download" data-doc="vibe-coding" rel="noopener">Скачать PDF</a></div>
       </article>
-      <article class="card">
+      <article class="card" id="idea-to-file">
         <a class="cv" href="https://disk.yandex.ru/i/sfhmaOYIL2PVKw" data-goal="download" data-doc="idea-to-file" rel="noopener" tabindex="-1" aria-hidden="true"><img src="covers/idea-to-file.jpg" alt="" loading="lazy"></a>
         <h3>От идеи до файла</h3>
         <p class="d">27 рабочих регламентов автора: от презентации до стрима и от проверки спроса до новой редакции. Тарифы 16 сервисов, словарь и источники.</p>
         <p class="m">193 стр. · PDF, 6,9 МБ · сведения на 24.11.2026</p>
         <div class="acts"><a class="btn sm" href="https://disk.yandex.ru/i/sfhmaOYIL2PVKw" data-goal="download" data-doc="idea-to-file" rel="noopener">Скачать PDF</a></div>
       </article>
-      <article class="card">
+      <article class="card" id="idea-to-sale">
         <a class="cv" href="https://disk.yandex.ru/i/9EIXm_6oVVTROg" data-goal="download" data-doc="idea-to-sale" rel="noopener" tabindex="-1" aria-hidden="true"><img src="covers/idea-to-sale.jpg" alt="" loading="lazy"></a>
         <h3>От идеи до первой продажи</h3>
         <p class="d">Девять этапов на одном примере: спрос, факты, текст, оформление, публикация, первая продажа. Маршруты для 12 типов материалов и план на 30, 60 и 90 дней.</p>
         <p class="m">108 стр. · PDF, 5,3 МБ · сведения на 24.11.2026</p>
         <div class="acts"><a class="btn sm" href="https://disk.yandex.ru/i/9EIXm_6oVVTROg" data-goal="download" data-doc="idea-to-sale" rel="noopener">Скачать PDF</a></div>
       </article>
-      <article class="card">
+      <article class="card" id="home-publishing">
         <a class="cv" href="https://disk.yandex.ru/i/y9XJBnurCA6uAA" data-goal="download" data-doc="home-publishing" rel="noopener" tabindex="-1" aria-hidden="true"><img src="covers/home-publishing.jpg" alt="" loading="lazy"></a>
         <h3>Домашнее издательство на нейросетях</h3>
         <p class="d">Образец технического задания: 54 обязательных требования, работы по шагам, этапы и приёмка, 14 промптов исполнителя и пустой шаблон ТЗ.</p>
@@ -172,35 +174,35 @@
     <section>
       <h2>Площадки для автора</h2>
       <div class="grid">
-      <article class="card">
+      <article class="card" id="where-to-sell">
         <a class="cv" href="https://disk.yandex.ru/i/WlLL-xWJ9o-UQw" data-goal="download" data-doc="where-to-sell" rel="noopener" tabindex="-1" aria-hidden="true"><img src="covers/where-to-sell.jpg" alt="" loading="lazy"></a>
         <h3>Где продавать цифровые материалы: 22 площадки</h3>
         <p class="d">21 карточка площадки по единой схеме: что продаётся, регистрация, выплаты, комиссия, проверка, права и расчёт с одной продажи. Плюс как защитить файлы от копирования.</p>
         <p class="m">103 стр. · PDF, 5,0 МБ · сведения на 23.11.2026</p>
         <div class="acts"><a class="btn sm" href="https://disk.yandex.ru/i/WlLL-xWJ9o-UQw" data-goal="download" data-doc="where-to-sell" rel="noopener">Скачать PDF</a></div>
       </article>
-      <article class="card">
+      <article class="card" id="marketplaces">
         <a class="cv" href="https://disk.yandex.ru/i/UMOALNwNTWEThQ" data-goal="download" data-doc="marketplaces" rel="noopener" tabindex="-1" aria-hidden="true"><img src="covers/marketplaces.jpg" alt="" loading="lazy" style="object-position:50% 100%"></a>
         <h3>Маркетплейсы цифровых продуктов</h3>
         <p class="d">120 площадок для шаблонов, плагинов, курсов, стоков, 3D-моделей и файлов: что продавать, как платят автору, условия доступа и расчёт комиссии.</p>
         <p class="m">32 стр. · PDF, 5,7 МБ · сведения на 11.11.2026</p>
         <div class="acts"><a class="btn sm" href="https://disk.yandex.ru/i/UMOALNwNTWEThQ" data-goal="download" data-doc="marketplaces" rel="noopener">Скачать PDF</a></div>
       </article>
-      <article class="card">
+      <article class="card" id="article-platforms">
         <a class="cv" href="https://disk.yandex.ru/i/-JW2w7nJNYKY8w" data-goal="download" data-doc="article-platforms" rel="noopener" tabindex="-1" aria-hidden="true"><img src="covers/article-platforms.jpg" alt="" loading="lazy" style="object-position:50% 100%"></a>
         <h3>Площадки для авторских статей и обсуждений</h3>
         <p class="d">Рейтинг 34 площадок: где статья найдёт читателя, а читатель захочет ответить. Отдельно — что важно знать, если вы в России.</p>
         <p class="m">72 стр. · PDF, 3,3 МБ · сведения на 04.10.2026</p>
         <div class="acts"><a class="btn sm" href="https://disk.yandex.ru/i/-JW2w7nJNYKY8w" data-goal="download" data-doc="article-platforms" rel="noopener">Скачать PDF</a></div>
       </article>
-      <article class="card">
+      <article class="card" id="blog-platforms">
         <a class="cv" href="https://disk.yandex.ru/i/8UFl-JvRvBU6iQ" data-goal="download" data-doc="blog-platforms" rel="noopener" tabindex="-1" aria-hidden="true"><img src="covers/blog-platforms.jpg" alt="" loading="lazy" style="object-position:50% 100%"></a>
         <h3>Платформы блогов, СМИ и форумов 2026</h3>
         <p class="d">26 издательских платформ и 12 форумных систем: на чём запустить блог, издание или сообщество, сколько это стоит и где технические пределы.</p>
         <p class="m">93 стр. · PDF, 4,3 МБ · сведения на 06.10.2026</p>
         <div class="acts"><a class="btn sm" href="https://disk.yandex.ru/i/8UFl-JvRvBU6iQ" data-goal="download" data-doc="blog-platforms" rel="noopener">Скачать PDF</a></div>
       </article>
-      <article class="card">
+      <article class="card" id="author-growth">
         <a class="cv" href="https://disk.yandex.ru/i/wWLdJOJMTzNtBw" data-goal="download" data-doc="author-growth" rel="noopener" tabindex="-1" aria-hidden="true"><img src="covers/author-growth.jpg" alt="" loading="lazy" style="object-position:50% 100%"></a>
         <h3>Веб-сервисы для роста автора</h3>
         <p class="d">34 платформы, где продавать книги, курсы и рассылки англоязычной аудитории и собирать вокруг них сообщество.</p>
@@ -212,42 +214,42 @@
     <section>
       <h2>Учёба и карьера</h2>
       <div class="grid">
-      <article class="card">
+      <article class="card" id="distance-learning">
         <a class="cv" href="https://disk.yandex.ru/i/HQa-MX3kvE6Sgg" data-goal="download" data-doc="distance-learning" rel="noopener" tabindex="-1" aria-hidden="true"><img src="covers/distance-learning.jpg" alt="" loading="lazy" style="object-position:50% 100%"></a>
         <h3>Заочное и дистанционное обучение</h3>
         <p class="d">49 специальностей в государственных вузах 19 городов России: цены за год, экзамены, дисциплины и официальные ссылки 144 вузов. Плюс рейтинги и 8 частных вузов.</p>
         <p class="m">326 стр. · PDF, 21,6 МБ · сведения на 15.11.2026</p>
         <div class="acts"><a class="btn sm" href="https://disk.yandex.ru/i/HQa-MX3kvE6Sgg" data-goal="download" data-doc="distance-learning" rel="noopener">Скачать PDF</a></div>
       </article>
-      <article class="card">
+      <article class="card" id="calendar-2027">
         <a class="cv" href="https://disk.yandex.ru/i/rXx1X6g3HHK3iA" data-goal="download" data-doc="calendar-2027" rel="noopener" tabindex="-1" aria-hidden="true"><img src="covers/calendar-2027.jpg" alt="" loading="lazy"></a>
         <h3>Календарь 2027</h3>
         <p class="d">88 событий, олимпиад и маршрутов поступления в Москве и Санкт-Петербурге по месяцам: библиотеки, HR, философия, педагогика, издательское дело, журналистика.</p>
         <p class="m">64 стр. · PDF, 0,4 МБ · сведения на 15.10.2026</p>
         <div class="acts"><a class="btn sm" href="https://disk.yandex.ru/i/rXx1X6g3HHK3iA" data-goal="download" data-doc="calendar-2027" rel="noopener">Скачать PDF</a></div>
       </article>
-      <article class="card">
+      <article class="card" id="career-counselor">
         <a class="cv" href="https://disk.yandex.ru/i/x3OM1oMiZEL2qg" data-goal="download" data-doc="career-counselor" rel="noopener" tabindex="-1" aria-hidden="true"><img src="covers/career-counselor.jpg" alt="" loading="lazy" style="object-position:50% 100%"></a>
         <h3>Профориентолог</h3>
         <p class="d">540 материалов для начинающего и опытного профориентолога: книги, фильмы, сайты практиков, где искать работу, организации, тесты, курсы, законы и рабочие инструменты.</p>
         <p class="m">103 стр. · PDF, 20,4 МБ · сведения на 12.11.2026</p>
         <div class="acts"><a class="btn sm" href="https://disk.yandex.ru/i/x3OM1oMiZEL2qg" data-goal="download" data-doc="career-counselor" rel="noopener">Скачать PDF</a></div>
       </article>
-      <article class="card">
+      <article class="card" id="prompt-engineer-hr">
         <a class="cv" href="https://disk.yandex.ru/i/woZLrZkOKSCgOA" data-goal="download" data-doc="prompt-engineer-hr" rel="noopener" tabindex="-1" aria-hidden="true"><img src="covers/prompt-engineer-hr.jpg" alt="" loading="lazy" style="object-position:50% 100%"></a>
         <h3>Промпт-инженер в образовании и HR</h3>
         <p class="d">540 материалов для специалиста, который помогает тьютору, преподавателю и HR-отделу: книги, фильмы, сайты, где искать работу и заказы, организации, банки промптов, курсы.</p>
         <p class="m">104 стр. · PDF, 16,5 МБ · сведения на 12.11.2026</p>
         <div class="acts"><a class="btn sm" href="https://disk.yandex.ru/i/woZLrZkOKSCgOA" data-goal="download" data-doc="prompt-engineer-hr" rel="noopener">Скачать PDF</a></div>
       </article>
-      <article class="card">
+      <article class="card" id="infosec-certs">
         <a class="cv" href="https://disk.yandex.ru/i/46eIlWbY3NqGBw" data-goal="download" data-doc="infosec-certs" rel="noopener" tabindex="-1" aria-hidden="true"><img src="covers/infosec-certs.jpg" alt="" loading="lazy" style="object-position:50% 100%"></a>
         <h3>Сертификации по информационной безопасности</h3>
         <p class="d">14 международных и национальных экзаменов, российские сертификации и переподготовка, как сдать экзамен из России, зарплаты по городам.</p>
         <p class="m">43 стр. · PDF, 1,9 МБ · сведения на 09.11.2026</p>
         <div class="acts"><a class="btn sm" href="https://disk.yandex.ru/i/46eIlWbY3NqGBw" data-goal="download" data-doc="infosec-certs" rel="noopener">Скачать PDF</a></div>
       </article>
-      <article class="card">
+      <article class="card" id="career-platform">
         <a class="cv" href="https://disk.yandex.ru/i/7JrBcmt-HVklBA" data-goal="download" data-doc="career-platform" rel="noopener" tabindex="-1" aria-hidden="true"><img src="covers/career-platform.jpg" alt="" loading="lazy" style="object-position:50% 100%"></a>
         <h3>Платформа для профориентологов и абитуриентов</h3>
         <p class="d">Как собрать с нейросетью сервис со справочниками по вузам и профессиям, тестом и календарём приёма. 16 карточек элементов, только официальные источники.</p>
@@ -259,14 +261,14 @@
     <section>
       <h2>Деньги и право</h2>
       <div class="grid">
-      <article class="card">
+      <article class="card" id="kak-vernut-dengi">
         <a class="cv" href="https://disk.yandex.ru/i/FRZOIpto4_Kp0A" data-goal="download" data-doc="kak-vernut-dengi" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/files/kak-vernut-dengi/page-01.jpg" alt="" loading="lazy"></a>
         <h3>Как вернуть деньги</h3>
         <p class="d">Товары из магазина и интернета, сложная техника, экспертиза, онлайн-курсы, подписки, допуслуги, покупки за рубежом. 10 образцов писем.</p>
         <p class="m">24 стр. · PDF, 0,7 МБ · сведения на 10.12.2026</p>
         <div class="acts"><a class="btn sm" href="https://disk.yandex.ru/i/FRZOIpto4_Kp0A" data-goal="download" data-doc="kak-vernut-dengi" rel="noopener">Скачать PDF</a><a class="more" href="/files/kak-vernut-dengi/">Подробнее</a></div>
       </article>
-      <article class="card">
+      <article class="card" id="usn-2026-2027">
         <a class="cv" href="https://disk.yandex.ru/i/EPpLSyvqcPJE0A" data-goal="download" data-doc="usn-2026-2027" rel="noopener" tabindex="-1" aria-hidden="true"><img src="covers/usn-2026-2027.jpg" alt="" loading="lazy"></a>
         <h3>УСН 2026–2027</h3>
         <p class="d">Таблица изменений для бухгалтера на УСН после налоговой реформы 2026 года: НДС, взносы, отчётность, со ссылками на нормы.</p>
@@ -278,28 +280,28 @@
     <section>
       <h2>Кино и книги</h2>
       <div class="grid">
-      <article class="card">
+      <article class="card" id="dark-matter">
         <a class="cv" href="https://disk.yandex.ru/i/xcaS5km4nl6eOg" data-goal="download" data-doc="dark-matter" rel="noopener" tabindex="-1" aria-hidden="true"><img src="covers/dark-matter.jpg" alt="" loading="lazy"></a>
         <h3>«Тёмная материя» и мышление в «суперпозиции»</h3>
         <p class="d">Почему мультивселенная стала языком о выборе и о том, кем мы могли бы стать: метафора, замысел автора и физика. Во второй части — книги и сериалы.</p>
         <p class="m">11 стр. · PDF, 0,7 МБ · сведения на 28.10.2026</p>
         <div class="acts"><a class="btn sm" href="https://disk.yandex.ru/i/xcaS5km4nl6eOg" data-goal="download" data-doc="dark-matter" rel="noopener">Скачать PDF</a></div>
       </article>
-      <article class="card">
+      <article class="card" id="docs-kino-1">
         <a class="cv" href="https://disk.yandex.ru/i/pz04H8MkJwZCZw" data-goal="download" data-doc="docs-kino-1" rel="noopener" tabindex="-1" aria-hidden="true"><img src="covers/docs-kino-1.jpg" alt="" loading="lazy"></a>
         <h3>Документальное кино о сети, власти и доверии. Часть 1</h3>
         <p class="d">83 документальных фильма и сериала в 3 темах и 18 подтемах: от истории ARPANET до дипфейков, от предвыборных штабов до сект и финансовых афер. Здесь фильмы 1–28.</p>
         <p class="m">8 стр. · PDF, 0,5 МБ · сведения на 21.10.2026</p>
         <div class="acts"><a class="btn sm" href="https://disk.yandex.ru/i/pz04H8MkJwZCZw" data-goal="download" data-doc="docs-kino-1" rel="noopener">Скачать PDF</a></div>
       </article>
-      <article class="card">
+      <article class="card" id="docs-kino-2">
         <a class="cv" href="https://disk.yandex.ru/i/e9QVAnlVJKCa5g" data-goal="download" data-doc="docs-kino-2" rel="noopener" tabindex="-1" aria-hidden="true"><img src="covers/docs-kino-2.jpg" alt="" loading="lazy"></a>
         <h3>Документальное кино о сети, власти и доверии. Часть 2</h3>
         <p class="d">83 документальных фильма и сериала в 3 темах и 18 подтемах: от истории ARPANET до дипфейков, от предвыборных штабов до сект и финансовых афер. Здесь фильмы 29–56.</p>
         <p class="m">9 стр. · PDF, 0,5 МБ · сведения на 21.10.2026</p>
         <div class="acts"><a class="btn sm" href="https://disk.yandex.ru/i/e9QVAnlVJKCa5g" data-goal="download" data-doc="docs-kino-2" rel="noopener">Скачать PDF</a></div>
       </article>
-      <article class="card">
+      <article class="card" id="docs-kino-3">
         <a class="cv" href="https://disk.yandex.ru/i/bqgPI_h49XeNPA" data-goal="download" data-doc="docs-kino-3" rel="noopener" tabindex="-1" aria-hidden="true"><img src="covers/docs-kino-3.jpg" alt="" loading="lazy"></a>
         <h3>Документальное кино о сети, власти и доверии. Часть 3</h3>
         <p class="d">83 документальных фильма и сериала в 3 темах и 18 подтемах: от истории ARPANET до дипфейков, от предвыборных штабов до сект и финансовых афер. Здесь фильмы 57–83.</p>
@@ -311,35 +313,35 @@
     <section>
       <h2>Mac и Chrome</h2>
       <div class="grid">
-      <article class="card">
+      <article class="card" id="mac-disk-space">
         <a class="cv" href="https://disk.yandex.ru/i/pCOj73Vo64K9ng" data-goal="download" data-doc="mac-disk-space" rel="noopener" tabindex="-1" aria-hidden="true"><img src="covers/mac-disk-space.jpg" alt="" loading="lazy"></a>
         <h3>15 программ для анализа занятого места на Mac</h3>
         <p class="d">Рейтинг программ, которые показывают, чем занят диск: что умеет каждая, сколько стоит и когда какую выбрать.</p>
         <p class="m">9 стр. · PDF, 0,7 МБ · сведения на 25.09.2026</p>
         <div class="acts"><a class="btn sm" href="https://disk.yandex.ru/i/pCOj73Vo64K9ng" data-goal="download" data-doc="mac-disk-space" rel="noopener">Скачать PDF</a></div>
       </article>
-      <article class="card">
+      <article class="card" id="mac-tools">
         <a class="cv" href="https://disk.yandex.ru/i/BL-zzkgrLbdaeg" data-goal="download" data-doc="mac-tools" rel="noopener" tabindex="-1" aria-hidden="true"><img src="covers/mac-tools.jpg" alt="" loading="lazy"></a>
         <h3>Инструменты для Mac</h3>
         <p class="d">Компактная схема на 4 страницы: распознавание текста, загрузки, архив веб-страниц, RSS и план внедрения на 14 дней.</p>
         <p class="m">5 стр. · PDF, 0,2 МБ · сведения на 19.10.2026</p>
         <div class="acts"><a class="btn sm" href="https://disk.yandex.ru/i/BL-zzkgrLbdaeg" data-goal="download" data-doc="mac-tools" rel="noopener">Скачать PDF</a></div>
       </article>
-      <article class="card">
+      <article class="card" id="macos-apps">
         <a class="cv" href="https://disk.yandex.ru/i/JZl5S093FYjC-A" data-goal="download" data-doc="macos-apps" rel="noopener" tabindex="-1" aria-hidden="true"><img src="covers/macos-apps.jpg" alt="" loading="lazy"></a>
         <h3>Каталог приложений macOS 2026</h3>
         <p class="d">Приложения для рабочего Mac: исследования и автоматизация, заметки, планирование, обучение, файлы и связь. Балл по прозрачной методике и набор для старта.</p>
         <p class="m">13 стр. · PDF, 0,6 МБ · сведения на 03.11.2026</p>
         <div class="acts"><a class="btn sm" href="https://disk.yandex.ru/i/JZl5S093FYjC-A" data-goal="download" data-doc="macos-apps" rel="noopener">Скачать PDF</a></div>
       </article>
-      <article class="card">
+      <article class="card" id="chrome-mv3">
         <a class="cv" href="https://disk.yandex.ru/i/KIEtWk7yWRxxAQ" data-goal="download" data-doc="chrome-mv3" rel="noopener" tabindex="-1" aria-hidden="true"><img src="covers/chrome-mv3.jpg" alt="" loading="lazy"></a>
         <h3>Разработка расширений Chrome (MV3)</h3>
         <p class="d">Курс от понятий к работающему продукту: архитектура Manifest V3, разрешения, хранение данных и практика микрозадачами по 1–2 часа. Чек-листы для модерации.</p>
         <p class="m">42 стр. · PDF, 0,9 МБ · сведения на 25.08.2026</p>
         <div class="acts"><a class="btn sm" href="https://disk.yandex.ru/i/KIEtWk7yWRxxAQ" data-goal="download" data-doc="chrome-mv3" rel="noopener">Скачать PDF</a></div>
       </article>
-      <article class="card">
+      <article class="card" id="chrome-plugin-business">
         <a class="cv" href="https://disk.yandex.ru/i/MFvCB0aEk2pSQw" data-goal="download" data-doc="chrome-plugin-business" rel="noopener" tabindex="-1" aria-hidden="true"><img src="covers/chrome-plugin-business.jpg" alt="" loading="lazy"></a>
         <h3>Плагин для Chrome: от идеи до дохода</h3>
         <p class="d">Маршрут для разработчика с базовыми навыками: идея расширения, выпуск в Chrome Web Store, модели монетизации и метрики.</p>
