@@ -1,0 +1,86 @@
+/* Каталог ссылок /links. Цвета и шрифты — из /files/site.css */
+.wrap.wide{max-width:1240px}
+.top nav{align-items:center}
+.lang{font:700 13px/1 "Fira Sans",sans-serif;letter-spacing:.06em;border:1px solid var(--ln);background:transparent;color:var(--ink);
+  border-radius:8px;padding:7px 10px;cursor:pointer}
+.lang:hover{border-color:var(--mu)}
+.hero h1{font-size:clamp(38px,5vw,60px)}
+.hero h1,.hero .lead{text-wrap:balance}
+
+/* Блок скачивания */
+.dl{background:var(--card);border:1px solid var(--ln);border-radius:18px;padding:22px 22px 18px;box-shadow:0 1px 0 rgba(0,0,0,.04),0 12px 30px -18px rgba(0,0,0,.25)}
+.dl h2{font-size:26px;margin:0 0 6px}
+.dl-n{color:var(--mu);font-size:15px;margin:0 0 16px;font-variant-numeric:tabular-nums}
+.dl .btn{width:100%;justify-content:center;border:0;cursor:pointer;font-size:18px;padding:16px 20px}
+.dl .btn:disabled,.ghostbtn:disabled{opacity:.45;cursor:default;filter:none}
+.dl-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.ghostbtn{font:700 15px/1.2 "Fira Sans",sans-serif;padding:12px 14px;border-radius:12px;border:1px solid var(--ln);background:transparent;
+  color:var(--ink);cursor:pointer}
+.ghostbtn:hover:not(:disabled){border-color:var(--mu);background:light-dark(rgba(0,0,0,.03),rgba(255,255,255,.04))}
+.ghostbtn:focus-visible,.secs button:focus-visible,.card:focus-visible,.lang:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+.how{margin-top:16px;font-size:14px;color:var(--mu);border-top:1px solid var(--ln);padding-top:12px}
+.how summary{cursor:pointer;color:var(--ink);font-weight:700}
+.how ol{padding-left:20px;margin:10px 0}.how li{margin:6px 0}.how p{margin:0}
+
+/* Каталог: темы слева, поиск и карточки справа */
+.cat{display:grid;grid-template-columns:290px minmax(0,1fr);gap:32px;align-items:start;margin-top:52px}
+.side{position:sticky;top:14px;max-height:calc(100vh - 28px);overflow:auto;padding-right:4px;scrollbar-width:thin}
+.side h2{font-size:22px;margin:0 0 10px}
+.secs{list-style:none;margin:0;padding:0}
+.secs button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 10px;width:100%;text-align:left;background:none;border:0;
+  border-radius:10px;padding:8px 10px;color:var(--ink);font:400 15px/1.3 "Fira Sans",sans-serif;cursor:pointer}
+.secs button:hover{background:light-dark(rgba(0,0,0,.035),rgba(255,255,255,.05))}
+.secs .n{color:var(--mu);font-variant-numeric:tabular-nums;font-size:13px;align-self:center}
+.secs .bar{grid-column:1/-1;height:4px;border-radius:2px;background:light-dark(#dde0e5,#313338);overflow:hidden}
+.secs .bar i{display:block;height:100%;width:var(--w);background:var(--gold);border-radius:0 2px 2px 0}
+.secs button[aria-pressed=true]{background:var(--card);box-shadow:inset 0 0 0 1px var(--ln);font-weight:700}
+.secs button[aria-pressed=true] .n{color:var(--ink)}
+
+.searchbar{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--ln);
+  border-radius:14px;padding:0 14px;box-shadow:0 8px 20px -16px rgba(0,0,0,.35)}
+.searchbar:focus-within{border-color:var(--link);box-shadow:0 0 0 2px color-mix(in srgb,var(--link) 35%,transparent)}
+.searchbar svg{width:20px;height:20px;color:var(--mu);flex:none}
+.searchbar input{flex:1;min-width:0;border:0;background:transparent;font:400 17px/1.3 "Fira Sans",sans-serif;color:var(--ink);padding:15px 0;outline:none}
+.searchbar input::placeholder{color:var(--mu);opacity:.85}
+.searchbar kbd{font:700 13px/1 "Fira Sans",sans-serif;color:var(--mu);border:1px solid var(--ln);border-radius:6px;padding:4px 7px}
+.count{color:var(--mu);font-size:14px;margin:12px 2px;min-height:1.5em;font-variant-numeric:tabular-nums}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+.card{display:grid;grid-template-columns:38px minmax(0,1fr);grid-template-rows:auto auto 1fr;column-gap:12px;row-gap:3px;align-content:start;
+  background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--ink);
+  transition:border-color .12s,transform .12s,box-shadow .12s}
+.card:hover{border-color:var(--mu);transform:translateY(-1px);box-shadow:0 10px 22px -16px rgba(0,0,0,.4)}
+.av{grid-row:1/span 3;width:38px;height:38px;border-radius:10px;display:grid;place-items:center;
+  font:700 18px/1 "Fira XC","Fira Sans",sans-serif;
+  background:light-dark(hsl(var(--h) 42% 40%),hsl(var(--h) 34% 64%));color:light-dark(#fff,#16171a)}
+.card .t{font-weight:700;font-size:15px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.card .h{font-size:13px;color:var(--link);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.card .s{font-size:12px;color:var(--mu);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.card mark{background:light-dark(#f1dfb6,#5b4a24);color:inherit;border-radius:3px;padding:0 1px}
+.empty{grid-column:1/-1;background:var(--card);border:1px dashed var(--ln);border-radius:14px;padding:22px;color:var(--mu)}
+.empty p{margin:0 0 12px}
+.moreb{text-align:center;margin:20px 0 0}
+.moreb .ghostbtn{min-width:260px}
+.note{font-size:14px;color:var(--mu);max-width:62em;margin-top:44px;line-height:1.6}
+
+@media (max-width:980px){
+  .cat{grid-template-columns:minmax(0,1fr);gap:16px}
+  .side{position:static;max-height:none;overflow:visible;padding:0;min-width:0}
+  .side h2{display:none}
+  .secs{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+  .secs li{flex:0 0 auto}
+  .secs button{display:flex;gap:8px;padding:8px 12px;border:1px solid var(--ln);border-radius:999px;white-space:nowrap;font-size:14px}
+  .secs .bar{display:none}
+}
+@media (max-width:520px){
+  .top{align-items:flex-start}
+  .top nav{gap:10px 14px;font-size:13px}
+  .hero h1{font-size:40px}
+  .dl{padding:18px 16px 14px}
+  .dl-row{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr}
+  .searchbar kbd{display:none}
+  .moreb .ghostbtn{width:100%;min-width:0}
+}
+@media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+.main{min-width:0}
