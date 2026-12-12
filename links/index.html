@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ссылки Артура Ханта — 7 318 сервисов и статей по 17 темам</title>
+<meta name="description" content="Каталог полезных ссылок: поиск информации, безопасность, нейросети, код, учёба, работа и деньги. Поиск по названию и адресу, скачивание в закладки браузера, таблицей или для Papka.">
+<meta name="ym-id" content="114947171">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ссылки Артура Ханта — 7 318 сервисов и статей по 17 темам">
+<meta property="og:description" content="Поиск по каталогу и скачивание в закладки браузера одной кнопкой.">
+<meta property="og:url" content="https://gamer-se.github.io/links/">
+<link rel="canonical" href="https://gamer-se.github.io/links/">
+<link rel="preload" href="/files/fonts/fira-xc-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="catalog.json" as="fetch" type="application/json" crossorigin>
+<link rel="stylesheet" href="/files/site.css">
+<link rel="stylesheet" href="links.css">
+<script src="/files/site.js" defer></script>
+<script src="links.js" defer></script>
+</head>
+<body>
+<div class="wrap wide">
+  <header class="top">
+    <b>Артур Хант</b>
+    <nav>
+      <a href="/files/" data-t="navFiles">Справочники</a>
+      <a href="/" data-t="navAll">Все сайты Артура →</a>
+      <button type="button" class="lang" id="lang" aria-label="Language">EN</button>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <p class="kick" data-t="kick">Каталог ссылок</p>
+      <h1 id="h1">7 318 полезных ссылок по 17 темам</h1>
+      <p class="lead" data-t="lead">Сервисы, инструменты и статьи, которые я собирал несколько лет: поиск информации, безопасность, нейросети, код, учёба, работа и деньги. Ищите по названию и адресу, скачивайте себе в закладки одной кнопкой.</p>
+      <ul class="facts" id="facts"></ul>
+    </div>
+    <aside class="dl" aria-labelledby="dlh">
+      <h2 id="dlh" data-t="dlTitle">Скачать себе</h2>
+      <p class="dl-n" id="dlN">Скачается всё: 7 318 ссылок</p>
+      <div class="dl-b">
+        <button type="button" class="btn" id="dlHtml" data-goal="links-html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 2h9l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm8 1.5V8h4.5L14 3.5zM11 10v5.6l-2.3-2.3-1.4 1.4L12 19.4l4.7-4.7-1.4-1.4-2.3 2.3V10h-2z"/></svg>
+          <span data-t="dlHtml">В закладки браузера</span>
+        </button>
+        <div class="dl-row">
+          <button type="button" class="ghostbtn" id="dlCsv" data-goal="links-csv" data-t="dlCsv">Таблицей CSV</button>
+          <button type="button" class="ghostbtn" id="dlJson" data-goal="links-json" data-t="dlJson">Для Papka (JSON)</button>
+        </div>
+      </div>
+      <details class="how">
+        <summary data-t="howTitle">Как добавить в браузер</summary>
+        <ol>
+          <li data-t="how1"><b>Chrome, Яндекс Браузер, Edge:</b> откройте закладки (Ctrl+Shift+O или ⌘+Shift+O) → ⋮ → «Импорт закладок» → выберите скачанный файл.</li>
+          <li data-t="how2"><b>Safari:</b> «Файл» → «Импорт из» → «Файл HTML с закладками».</li>
+          <li data-t="how3"><b>Firefox:</b> «Закладки» → «Управление закладками» → «Импорт и резервные копии» → «Импорт закладок из HTML».</li>
+        </ol>
+        <p data-t="how4">Темы станут папками. Если выбрана тема или введён поиск, скачается только то, что видно в списке.</p>
+      </details>
+    </aside>
+  </section>
+
+  <section class="cat" aria-label="Каталог">
+    <aside class="side">
+      <h2 data-t="topics">Темы</h2>
+      <ol class="secs" id="secs"></ol>
+    </aside>
+    <div class="main">
+      <div class="searchbar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 3a7 7 0 0 1 5.6 11.2l5.1 5.1-1.4 1.4-5.1-5.1A7 7 0 1 1 10 3zm0 2a5 5 0 1 0 0 10 5 5 0 0 0 0-10z"/></svg>
+        <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Поиск: например, проверка фото, osint, нейросеть для видео" aria-label="Поиск по ссылкам">
+        <kbd title="Нажмите /, чтобы начать поиск">/</kbd>
+      </div>
+      <p class="count" id="count" aria-live="polite">Загружаю каталог…</p>
+      <div class="grid" id="grid"></div>
+      <div class="moreb"><button type="button" class="ghostbtn" id="more" hidden></button></div>
+    </div>
+  </section>
+
+  <p class="note"><span data-t="note">Ссылки ведут на сторонние сайты. Я собирал их несколько лет, а перед публикацией убрал личные и сомнительные ссылки и сайты организаций, которые запрещены или признаны нежелательными в России. Сайты меняются: если ссылка не открывается или ведёт не туда, напишите мне.</span><br><span data-t="meta">* Meta (Facebook, Instagram) признана в России экстремистской организацией, её деятельность запрещена.</span></p>
+
+  <footer>
+    <span>Артур Хант</span>
+    <a href="https://t.me/artur_ishkildin">Telegram-канал</a>
+    <a href="https://vk.ru/arthur_khant">ВКонтакте</a>
+    <a href="https://t.me/gamer_se" data-t="fWrite">Ссылка не работает — напишите</a>
+    <a href="/files/" data-t="navFiles">Справочники</a>
+    <a href="/privacy/" data-t="fPrivacy">Политика конфиденциальности и cookies</a>
+  </footer>
+</div>
+<noscript><p class="wrap">Для поиска нужен JavaScript. Весь каталог одним файлом: <a href="catalog.json">catalog.json</a>.</p></noscript>
+</body>
+</html>
