@@ -1,10 +1,10 @@
 @font-face{font-family:"Fira Sans";src:url(/files/fonts/fira-400.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Fira Sans";src:url(/files/fonts/fira-700.woff2) format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:"Fira XC";src:url(/files/fonts/fira-xc-700.woff2) format("woff2");font-weight:700;font-display:swap}
+/* Тёмная тема — через prefers-color-scheme, без функции light-dark: она работает только с Chrome 123, а нужен Chrome 120+ */
 :root{color-scheme:light dark;
-  --bg:light-dark(#e6e9ee,#1b1c1f);--card:light-dark(#f7f6f3,#26272b);--ink:light-dark(#15171a,#ecebe6);
-  --mu:light-dark(#4b5058,#b3b1ab);--ln:light-dark(#cfd3d9,#3a3c41);--gold:#c9a25b;--goldink:#17140e;
-  --link:light-dark(#22395a,#a9c0dc)}
+  --bg:#e6e9ee;--card:#f7f6f3;--ink:#15171a;--mu:#4b5058;--ln:#cfd3d9;--gold:#c9a25b;--goldink:#17140e;--link:#22395a;--kick:#8a6a2c}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1c1f;--card:#26272b;--ink:#ecebe6;--mu:#b3b1ab;--ln:#3a3c41;--link:#a9c0dc;--kick:#d8b877}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 "Fira Sans",system-ui,sans-serif}
@@ -14,7 +14,7 @@ a{color:var(--link)}
 .top a{color:var(--mu);text-decoration:none}.top a:hover{color:var(--ink)}
 .top b{font:700 15px/1 "Fira XC","Fira Sans",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
 .hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:start}
-.kick{font:700 14px/1 "Fira XC","Fira Sans",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:light-dark(#8a6a2c,#d8b877);margin:6px 0 14px}
+.kick{font:700 14px/1 "Fira XC","Fira Sans",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--kick);margin:6px 0 14px}
 h1{font:700 clamp(38px,5.4vw,64px)/1 "Fira XC","Fira Sans",sans-serif;margin:0 0 18px;letter-spacing:-.005em}
 .lead{font-size:19px;color:var(--mu);margin:0 0 22px;max-width:36em}
 .facts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px;padding:0;list-style:none}
