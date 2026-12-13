@@ -16,11 +16,14 @@
    COLOUR and TYPE: титул и «Автор контента» — светлый беж; роли — глубокие цвета сайтов, светлый текст, золото. Fira Sans Extra Condensed + Fira Sans.
    LAYOUT: 4 размера. Большой экран и ноутбук (от 1024): слева роль, справа окно сайта. Средний (600–1023, планшет или пол-экрана): шапка роли во всю ширину, ниже две колонки. Телефон (до 600): одна колонка. */
 :root{color-scheme:light dark;
---bg:light-dark(#e6e9ee,#1b1c1f);--bg2:light-dark(#ece7df,#1f2023);--card:light-dark(#f7f6f3,#26272b);
---ink:light-dark(#15171a,#ecebe6);--mu:light-dark(#4b5058,#b3b1ab);--ln:light-dark(#cfd3d9,#3a3c41);
---gold:#c9a25b;--goldtx:light-dark(#8a6a2c,#d8b877);--goldink:#17140e;--link:light-dark(#22395a,#a9c0dc);--plate:light-dark(#d5dbe3,#2b2d31);
+--bg:#e6e9ee;--bg2:#ece7df;--card:#f7f6f3;
+--ink:#15171a;--mu:#4b5058;--ln:#cfd3d9;
+--gold:#c9a25b;--goldtx:#8a6a2c;--goldink:#17140e;--link:#22395a;--plate:#d5dbe3;
 --tm:var(--mu);--tl:var(--ln);--gl:var(--goldtx);
 --ease:cubic-bezier(.2,.7,.2,1)}
+/* Dark colours without the light-dark function: it exists only from Chrome 123, the minimum here is Chrome 120. */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#1b1c1f;--bg2:#1f2023;--card:#26272b;--ink:#ecebe6;--mu:#b3b1ab;--ln:#3a3c41;--goldtx:#d8b877;--link:#a9c0dc;--plate:#2b2d31}}
+:root[data-theme=dark]{--bg:#1b1c1f;--bg2:#1f2023;--card:#26272b;--ink:#ecebe6;--mu:#b3b1ab;--ln:#3a3c41;--goldtx:#d8b877;--link:#a9c0dc;--plate:#2b2d31}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
