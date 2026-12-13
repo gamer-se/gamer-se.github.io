@@ -134,18 +134,40 @@
     });
     return out;
   }
+  // Слово стоит с начала слова в тексте (после пробела, точки или дефиса)
+  function wordAt(s, x) {
+    for (var at = s.indexOf(x); at >= 0; at = s.indexOf(x, at + 1)) if (at === 0 || ' .-'.indexOf(s[at - 1]) >= 0) return true;
+    return false;
+  }
+  // a[0] — основа набранного слова, ищется и внутри слов (кроме коротких); синонимы — только с начала слова
   function hit(r, a) {
     var best = 0;
     for (var k = 0; k < a.length; k++) {
-      var x = a[k], at = r.t.indexOf(x), sc = 0;
-      if (at === 0 || (at > 0 && r.t[at - 1] === ' ')) sc = 4;
-      else if (at > 0) sc = 2;
-      else if (r.hn.indexOf(x) >= 0) sc = 2;
-      else if (r.sn.indexOf(x) >= 0) sc = 1;
-      if (k > 0 && sc) sc -= 0.5;
+      var x = a[k], sc = 0;
+      if (k === 0 && x.length <= 3) {
+        // Короткое слово («ai», «vpn») внутри слов найдёт лишнее: «ai» в «mail»
+        if (wordAt(r.t, x)) sc = 4;
+        else if (wordAt(r.hn, x)) sc = 2;
+        else if (wordAt(r.sn, x)) sc = 1;
+      } else if (k === 0) {
+        var at = r.t.indexOf(x);
+        if (at === 0 || (at > 0 && r.t[at - 1] === ' ')) sc = 4;
+        else if (at > 0) sc = 2;
+        else if (r.hn.indexOf(x) >= 0) sc = 2;
+        else if (r.sn.indexOf(x) >= 0) sc = 1;
+      } else if (wordAt(r.t, x)) sc = 3.5;
+      else if (wordAt(r.hn, x)) sc = 1.5;
+      else if (wordAt(r.sn, x)) sc = 0.5;
       if (sc > best) best = sc;
     }
     return best;
+  }
+  // Предлоги и союзы в запросе не ищем: «поиск по фото» = «поиск фото». Если запрос только из них — ищем как есть
+  var STOP = ['в', 'во', 'на', 'по', 'для', 'из', 'и', 'с', 'со', 'о', 'об', 'от', 'к', 'ко', 'без', 'про', 'за', 'до', 'у', 'а', 'или', 'как',
+    'the', 'of', 'for', 'and', 'to', 'in', 'on', 'a', 'an'];
+  function content(words) {
+    var k = words.filter(function (w) { return STOP.indexOf(w) < 0; });
+    return k.length ? k : words;
   }
   function match(words) {
     if (!words.length && !state.s) return mixed.slice();
@@ -166,12 +188,12 @@
   }
 
   function compute() {
-    var q = norm(state.q), words = q ? q.split(' ').filter(Boolean) : [];
+    var q = norm(state.q), words = content(q ? q.split(' ').filter(Boolean) : []);
     layoutQ = '';
     view = match(words);
     if ((!view.length || view.partial) && words.length) {
       var alt = norm(swapLayout(state.q));
-      if (alt && alt !== q) { var v2 = match(alt.split(' ').filter(Boolean)); if (v2.length && !v2.partial) { view = v2; layoutQ = alt; } }
+      if (alt && alt !== q) { var v2 = match(content(alt.split(' ').filter(Boolean))); if (v2.length && !v2.partial) { view = v2; layoutQ = alt; } }
     }
   }
 
@@ -216,7 +238,7 @@
 
   function render() {
     var grid = $('#grid'), more = $('#more'), count = $('#count');
-    var q = norm(layoutQ || state.q), words = q ? q.split(' ').filter(Boolean) : [];
+    var q = norm(layoutQ || state.q), words = content(q ? q.split(' ').filter(Boolean) : []);
     var k = Math.min(state.n, view.length);
     var frag = document.createDocumentFragment();
     for (var i = 0; i < k; i++) frag.appendChild(card(view[i], words));
