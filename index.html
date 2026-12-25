@@ -102,6 +102,7 @@ p{text-wrap:pretty}
 .sw-box{container-type:inline-size;margin:0 0 26px}
 .switch{position:relative;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;padding:5px;border-radius:28px;background:rgba(255,255,255,.08);border:1px solid var(--tl);isolation:isolate}
 .switch.n2{max-width:420px}
+.switch.n3{max-width:560px}
 .switch button{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;gap:7px;border:0;background:none;color:var(--tm);font:500 15px/1.15 "Fira Sans",sans-serif;padding:12px 10px;min-height:46px;border-radius:999px;cursor:pointer;white-space:nowrap;transition:color .3s}
 .switch button:hover{color:#fff}
 .switch button[aria-selected=true]{color:var(--goldink)}
@@ -111,6 +112,7 @@ p{text-wrap:pretty}
 .switch.light{background:var(--card);border-color:var(--ln)}
 .switch.light button{color:var(--mu)}.switch.light button:hover{color:var(--ink)}
 .switch.light button[aria-selected=true]{color:var(--goldink)}
+@container (max-width:460px){.switch.n3{grid-auto-flow:row;grid-template-columns:1fr}}
 @container (max-width:520px){.switch.n4{grid-auto-flow:row;grid-template-columns:repeat(2,minmax(0,1fr))}}
 @container (max-width:300px){.switch.n2{grid-auto-flow:row;grid-template-columns:1fr}}
 
@@ -195,7 +197,7 @@ footer a{color:var(--mu)}
  .r-line{max-width:40em}
  .screen{padding:80px 0 68px}
  .sw-box{margin-bottom:0;display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px}
- .switch{flex:1 1 auto}.switch.n4{flex:0 1 560px}
+ .switch{flex:1 1 auto}.switch.n4,.switch.n3{flex:0 1 560px}
  .legend{margin:0}
  .switch.n2{max-width:440px}
  .r-media{align-self:start}
@@ -290,7 +292,7 @@ footer .later{flex-basis:100%;max-width:none;margin:0 0 8px;font-size:14px;color
 <section class="screen role" id="tutor" style="--sbg:#134D5A" aria-labelledby="tutor-h">
  <div class="wrap r-grid">
   <div class="r-head rv">
-   <div class="rmap" aria-hidden="true"><span class="g on"><i></i><i></i><i></i><i></i></span><span class="g"><i></i></span><span class="g"><i></i><i></i></span><span class="g"><i></i><i></i></span></div><p class="eyebrow">Роль 1 из 4</p>
+   <div class="rmap" aria-hidden="true"><span class="g on"><i></i><i></i><i></i><i></i></span><span class="g"><i></i><i></i></span><span class="g"><i></i><i></i><i></i></span><span class="g"><i></i><i></i></span></div><p class="eyebrow">Роль 1 из 4</p>
    <h2 id="tutor-h">Репетитор</h2>
    <p class="r-line">Учу один на один по видеосвязи. После урока остаются материалы и подборка для углубления.</p>
    <div class="sw-box"><div class="switch n4" role="tablist" aria-label="Сайты: репетитор"><button type="button" role="tab" id="t-ai" aria-controls="p-ai" aria-selected="true" tabindex="0" data-id="ai" data-bg="#134D5A" data-url="gamer-se.github.io/cv-ai"><span>Нейросети</span></button><button type="button" role="tab" id="t-sec" aria-controls="p-sec" aria-selected="false" tabindex="-1" data-id="sec" data-bg="#1C2538" data-url="gamer-se.github.io/cv-security"><span>Безопасность</span></button><button type="button" role="tab" id="t-edu" aria-controls="p-edu" aria-selected="false" tabindex="-1" data-id="edu" data-bg="#3A302F" data-url="gamer-se.github.io/cv-edtech"><span>Экзамены</span></button><button type="button" role="tab" id="t-brain" aria-controls="p-brain" aria-selected="false" tabindex="-1" data-id="brain" data-bg="#35453D" data-url="gamer-se.github.io/cv-mind"><span>Мышление</span></button><span class="knob" aria-hidden="true"></span></div></div>
@@ -323,62 +325,66 @@ footer .later{flex-basis:100%;max-width:none;margin:0 0 8px;font-size:14px;color
  </div>
  <a class="next" href="#doer">Дальше <span aria-hidden="true">↓</span></a>
 </section>
-<section class="screen role" id="doer" style="--sbg:#17191E" aria-labelledby="doer-h">
+<section class="screen role" id="doer" style="--sbg:#27346B" aria-labelledby="doer-h">
  <div class="wrap r-grid">
   <div class="r-head rv">
-   <div class="rmap" aria-hidden="true"><span class="g"><i></i><i></i><i></i><i></i></span><span class="g on"><i></i></span><span class="g"><i></i><i></i></span><span class="g"><i></i><i></i></span></div><p class="eyebrow">Роль 2 из 4</p>
+   <div class="rmap" aria-hidden="true"><span class="g"><i></i><i></i><i></i><i></i></span><span class="g on"><i></i><i></i></span><span class="g"><i></i><i></i><i></i></span><span class="g"><i></i><i></i></span></div><p class="eyebrow">Роль 2 из 4</p>
    <h2 id="doer-h">Исполнитель</h2>
    <p class="r-line">Беру задачу и делаю её сам: удалённо, по договору. Цену и срок называю до начала работы.</p>
-   
+   <div class="sw-box"><div class="switch n2" role="tablist" aria-label="Сайты: исполнитель"><button type="button" role="tab" id="t-dev" aria-controls="p-dev" aria-selected="true" tabindex="0" data-id="dev" data-bg="#27346B" data-url="gamer-se.github.io/cv-dev"><span>Разработка с ИИ</span></button><button type="button" role="tab" id="t-fin" aria-controls="p-fin" aria-selected="false" tabindex="-1" data-id="fin" data-bg="#17191E" data-url="gamer-se.github.io/cv-fintech"><span>Антифрод</span></button><span class="knob" aria-hidden="true"></span></div></div>
   </div>
-  <div class="r-body rv" style="--d:.1s"><div class="panel" data-pane="fin">
+  <div class="r-body rv" style="--d:.1s"><div class="panel" role="tabpanel" id="p-dev" aria-labelledby="t-dev" data-pane="dev">
+     <h3>Разработка с ИИ</h3>
+     <p class="what">Собираю расширения Chrome, каталоги с поиском, программы для Mac и веб-сервисы: от одной ручной задачи до готовой версии.</p>
+     <p class="who"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg><span>Малое дело и команды, где одно и то же действие повторяют каждый день.</span></p>
+     <div class="act"><a class="btn" href="https://gamer-se.github.io/cv-dev/">Открыть сайт <span aria-hidden="true">→</span></a></div>
+    </div><div class="panel" role="tabpanel" id="p-fin" aria-labelledby="t-fin" data-pane="fin" hidden>
      <h3>Антифрод и проверка контрагентов <em class="ltag">отложено</em></h3>
      <p class="what">Проверяю клиентов, контрагентов и их владельцев. Беру разовые заказы по договору и ищу удалённую работу в штате.</p>
      <p class="who"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg><span>Банки и финтех, компании перед сделкой или крупным договором. Работодатели.</span></p>
      <div class="act"><a class="btn" href="https://gamer-se.github.io/cv-fintech/">Открыть сайт <span aria-hidden="true">→</span></a></div>
     </div></div>
   <div class="r-media rv" style="--d:.15s">
-   <div class="browser"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="u">gamer-se.github.io/cv-fintech</span></div><div class="layers"><div class="layer on" data-id="fin"><img src="img/cv-fintech.jpg" alt="Первый экран сайта «Антифрод и проверка контрагентов»" loading="lazy"></div></div></div>
-   <div class="info" data-pane="fin"><ul class="facts"><li><b>3</b><span>уровня отчёта на один и тот же запрос</span></li><li><b>152-ФЗ</b><span>данные клиента в нейросети не передаю</span></li><li><b>RU · EN</b><span>резюме в PDF, цветное и чёрно-белое</span></li></ul></div>
+   <div class="browser"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="u">gamer-se.github.io/cv-dev</span></div><div class="layers"><div class="layer on" data-id="dev"><img src="img/cv-dev.jpg" alt="Первый экран сайта «Разработка с ИИ»" loading="lazy"></div><div class="layer" data-id="fin"><img src="img/cv-fintech.jpg" alt="Первый экран сайта «Антифрод и проверка контрагентов»" loading="lazy"></div></div></div>
+   <div class="info" data-pane="dev"><ul class="facts"><li><b>7</b><span>частей в семействе Papka</span></li><li><b>8</b><span>языков в интерфейсе Papka</span></li><li><b>7 318</b><span>ссылок в моём каталоге</span></li></ul></div><div class="info" data-pane="fin" hidden><ul class="facts"><li><b>3</b><span>уровня отчёта на один и тот же запрос</span></li><li><b>152-ФЗ</b><span>данные клиента в нейросети не передаю</span></li><li><b>RU · EN</b><span>резюме в PDF, цветное и чёрно-белое</span></li></ul></div>
   </div>
  </div>
  <a class="next" href="#consult">Дальше <span aria-hidden="true">↓</span></a>
 </section>
-<section class="screen role" id="consult" style="--sbg:#2A3340" aria-labelledby="consult-h">
+<section class="screen role" id="consult" style="--sbg:#3E2947" aria-labelledby="consult-h">
  <div class="wrap r-grid">
   <div class="r-head rv">
-   <div class="rmap" aria-hidden="true"><span class="g"><i></i><i></i><i></i><i></i></span><span class="g"><i></i></span><span class="g on"><i></i><i></i></span><span class="g"><i></i><i></i></span></div><p class="eyebrow">Роль 3 из 4</p>
+   <div class="rmap" aria-hidden="true"><span class="g"><i></i><i></i><i></i><i></i></span><span class="g"><i></i><i></i></span><span class="g on"><i></i><i></i><i></i></span><span class="g"><i></i><i></i></span></div><p class="eyebrow">Роль 3 из 4</p>
    <h2 id="consult-h">Консультант</h2>
    <p class="r-line">Помогаю принять решение до того, как вы вложите время и деньги, и веду проект до результата.</p>
-   <div class="sw-box"><div class="switch n2" role="tablist" aria-label="Сайты: консультант"><button type="button" role="tab" id="t-consult" aria-controls="p-consult" aria-selected="true" tabindex="0" data-id="consult" data-bg="#2A3340" data-url="скоро"><span>Профориентация</span><i class="soon" aria-hidden="true"></i><span class="vh"> (сайт готовится)</span></button><button type="button" role="tab" id="t-prod" aria-controls="p-prod" aria-selected="false" tabindex="-1" data-id="prod" data-bg="#22395A" data-url="скоро"><span>Онлайн-курсы</span><i class="soon" aria-hidden="true"></i><span class="vh"> (сайт готовится)</span></button><span class="knob" aria-hidden="true"></span></div><p class="legend"><i class="soon" aria-hidden="true"></i>сайт готовится</p></div>
+   <div class="sw-box"><div class="switch n3" role="tablist" aria-label="Сайты: консультант"><button type="button" role="tab" id="t-impl" aria-controls="p-impl" aria-selected="true" tabindex="0" data-id="impl" data-bg="#3E2947" data-url="gamer-se.github.io/cv-consult"><span>Внедрение ИИ</span></button><button type="button" role="tab" id="t-prod" aria-controls="p-prod" aria-selected="false" tabindex="-1" data-id="prod" data-bg="#143B33" data-url="gamer-se.github.io/cv-course"><span>Онлайн-курсы</span></button><button type="button" role="tab" id="t-consult" aria-controls="p-consult" aria-selected="false" tabindex="-1" data-id="consult" data-bg="#2A3340" data-url="скоро"><span>Профориентация</span><i class="soon" aria-hidden="true"></i><span class="vh"> (сайт готовится)</span></button><span class="knob" aria-hidden="true"></span></div><p class="legend"><i class="soon" aria-hidden="true"></i>сайт готовится</p></div>
   </div>
-  <div class="r-body rv" style="--d:.1s"><div class="panel" role="tabpanel" id="p-consult" aria-labelledby="t-consult" data-pane="consult">
+  <div class="r-body rv" style="--d:.1s"><div class="panel" role="tabpanel" id="p-impl" aria-labelledby="t-impl" data-pane="impl">
+     <h3>Внедрение ИИ в малом деле</h3>
+     <p class="what">Разбираю один рабочий процесс, настраиваю ИИ на подходящем участке и сравниваю со старым способом: время, ошибки, расходы.</p>
+     <p class="who"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg><span>Владельцы и руководители небольших компаний, предприниматели.</span></p>
+     <div class="act"><a class="btn" href="https://gamer-se.github.io/cv-consult/">Открыть сайт <span aria-hidden="true">→</span></a></div>
+    </div><div class="panel" role="tabpanel" id="p-prod" aria-labelledby="t-prod" data-pane="prod" hidden>
+     <h3>Онлайн-курсы с ИИ</h3>
+     <p class="what">Собираю курс вместе с экспертом: карта, сценарии, задания с разбором, критерии и файлы для платформы.</p>
+     <p class="who"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg><span>Эксперты, онлайн-школы и компании, у которых есть знания, но нет готового курса.</span></p>
+     <div class="act"><a class="btn" href="https://gamer-se.github.io/cv-course/">Открыть сайт <span aria-hidden="true">→</span></a></div>
+    </div><div class="panel" role="tabpanel" id="p-consult" aria-labelledby="t-consult" data-pane="consult" hidden>
      <h3>Профориентация для взрослых</h3>
      <p class="what">Разбираем, какую профессию выбрать, где учиться и как переучиться.</p>
      <p class="who"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg><span>Взрослые, которые хотят сменить работу или начинают заново.</span></p>
      <p class="fine">Не обещаю трудоустройство и не даю психологических консультаций.</p><div class="act"><a class="btn ghost" href="https://t.me/gamer_se">Узнать о старте</a></div>
-    </div><div class="panel" role="tabpanel" id="p-prod" aria-labelledby="t-prod" data-pane="prod" hidden>
-     <h3>Продюсирование онлайн-курсов</h3>
-     <p class="what">Собираю курс вместе с автором: от плана до последнего урока.</p>
-     <p class="who"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg><span>Эксперты и онлайн-школы, у которых есть знания, но нет готового курса.</span></p>
-     <div class="act"><a class="btn ghost" href="https://t.me/gamer_se">Узнать о старте</a></div>
     </div></div>
   <div class="r-media rv" style="--d:.15s">
-   <div class="browser"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="u">скоро</span></div><div class="layers"><div class="layer on" data-id="consult"><svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Сайт готовится">
+   <div class="browser"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="u">gamer-se.github.io/cv-consult</span></div><div class="layers"><div class="layer on" data-id="impl"><img src="img/cv-consult.jpg" alt="Первый экран сайта «Внедрение ИИ»" loading="lazy"></div><div class="layer" data-id="prod"><img src="img/cv-course.jpg" alt="Первый экран сайта «Онлайн-курсы с ИИ»" loading="lazy"></div><div class="layer" data-id="consult"><svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Сайт готовится">
  <rect class="a-bg" width="640" height="400"/><rect width="640" height="400" fill="url(#hatch)"/>
  <rect x="80" y="70" width="280" height="160" fill="#22395a" opacity=".88"/>
  <rect x="330" y="200" width="240" height="150" fill="#15171a" opacity=".82"/><rect x="330" y="200" width="240" height="150" fill="url(#dots)"/>
  <polygon points="380,30 600,50 470,190" fill="#c9a25b" opacity=".88"/>
  <polygon points="40,240 190,380 40,380" fill="#a9c0dc" opacity=".72"/>
  <path d="M50 250C190 225 400 205 600 170" stroke="#c9a25b" stroke-width="30" stroke-linecap="round" fill="none" opacity=".55"/>
- <path d="M120 370C260 330 420 300 590 260" stroke="#a9c0dc" stroke-width="26" stroke-linecap="round" fill="none" opacity=".5"/><rect x="12" y="12" width="616" height="376" rx="8" fill="none" stroke="#c9a25b" stroke-width="2" opacity=".7"/></svg></div><div class="layer" data-id="prod"><svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Сайт готовится">
- <rect class="a-bg" width="640" height="400"/><rect width="640" height="400" fill="url(#hatch)"/>
- <rect x="70" y="60" width="300" height="150" fill="#15171a" opacity=".82"/><rect x="70" y="60" width="300" height="150" fill="url(#dots)"/>
- <rect x="300" y="170" width="260" height="170" fill="#22395a" opacity=".85"/>
- <polygon points="470,30 610,40 560,170" fill="#c9a25b" opacity=".85"/>
- <polygon points="40,250 200,370 40,370" fill="#a9c0dc" opacity=".7"/>
- <path d="M60 300C200 270 380 250 590 220" stroke="#c9a25b" stroke-width="30" stroke-linecap="round" fill="none" opacity=".5"/><rect x="12" y="12" width="616" height="376" rx="8" fill="none" stroke="#c9a25b" stroke-width="2" opacity=".7"/></svg></div></div></div>
-   <div class="info" data-pane="consult"><ul class="facts"><li><b>13</b><span>направлений</span></li><li><b>9</b><span>должностей</span></li><li><b>40</b><span>программ обучения в рейтинге</span></li></ul><p class="src">Опираюсь на свои справочники</p></div><div class="info" data-pane="prod" hidden><ol class="flow"><li><i>1</i><span>Программа</span></li><li><i>2</i><span>Сценарии уроков</span></li><li><i>3</i><span>Учебные материалы</span></li></ol></div>
+ <path d="M120 370C260 330 420 300 590 260" stroke="#a9c0dc" stroke-width="26" stroke-linecap="round" fill="none" opacity=".5"/><rect x="12" y="12" width="616" height="376" rx="8" fill="none" stroke="#c9a25b" stroke-width="2" opacity=".7"/></svg></div></div></div>
+   <div class="info" data-pane="impl"><ul class="facts"><li><b>4</b><span>недели от разбора до решения</span></li><li><b>8</b><span>отделов, где ИИ уместен</span></li><li><b>20–39 %</b><span>компаний закрепили правила работы с ИИ</span></li></ul></div><div class="info" data-pane="consult" hidden><ul class="facts"><li><b>13</b><span>направлений</span></li><li><b>9</b><span>должностей</span></li><li><b>40</b><span>программ обучения в рейтинге</span></li></ul><p class="src">Опираюсь на свои справочники</p></div><div class="info" data-pane="prod" hidden><ol class="flow"><li><i>1</i><span>Программа</span></li><li><i>2</i><span>Сценарии уроков</span></li><li><i>3</i><span>Учебные материалы</span></li></ol></div>
   </div>
  </div>
  <a class="next" href="#author">Дальше <span aria-hidden="true">↓</span></a>
@@ -386,7 +392,7 @@ footer .later{flex-basis:100%;max-width:none;margin:0 0 8px;font-size:14px;color
 <section class="screen author" id="author" aria-labelledby="author-h">
  <div class="wrap r-grid">
   <div class="r-head rv">
-   <div class="rmap" aria-hidden="true"><span class="g"><i></i><i></i><i></i><i></i></span><span class="g"><i></i></span><span class="g"><i></i><i></i></span><span class="g on"><i></i><i></i></span></div><p class="eyebrow">Роль 4 из 4</p>
+   <div class="rmap" aria-hidden="true"><span class="g"><i></i><i></i><i></i><i></i></span><span class="g"><i></i><i></i></span><span class="g"><i></i><i></i><i></i></span><span class="g on"><i></i><i></i></span></div><p class="eyebrow">Роль 4 из 4</p>
    <h2 id="author-h">Автор контента</h2>
    <p class="r-line">Делюсь тем, что нашёл и проверил сам. Справочники раздаю бесплатно.</p>
    <div class="sw-box"><div class="switch n2 light" role="tablist" aria-label="Страницы"><button type="button" role="tab" id="t-pro" aria-controls="p-pro" aria-selected="true" tabindex="0" data-id="pro"><span>О работе</span></button><button type="button" role="tab" id="t-life" aria-controls="p-life" aria-selected="false" tabindex="-1" data-id="life"><span>О жизни</span></button><span class="knob" aria-hidden="true"></span></div></div>
