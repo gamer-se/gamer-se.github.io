@@ -127,8 +127,8 @@ DESCRIPTION:В конце недели умею: объяснить ус
  есяц. Делаю: Прохожу пробные задания ETS 
  и записываю устный ответ. Источники: Со
  став экзамена TOEFL iBT https://www.ets.org/toefl/test-taker
- s/ibt/about/content.html\; LearnEnglish https://learnenglish.britishcoun
- cil.org/
+ s/ibt/about/content.html\; Как писать на английском
+  https://owl.purdue.edu/owl/general_writing/academic_writing/index.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -922,10 +922,10 @@ DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Карусель: Бесплатные материалы для 
  подготовки
-DESCRIPTION:Что узнаю: Что дают ETS и Британски
- й совет без оплаты. Чем полезно: Начнёте
-  без покупки курса. Площадки: Instagram\, ВКо
- нтакте\, GitBook. Язык: рус\, англ.
+DESCRIPTION:Что узнаю: Что дают ETS и университ
+ ет Пердью без оплаты. Чем полезно: Начнё
+ те без покупки курса. Площадки: Instagram\, В
+ Контакте\, GitBook. Язык: рус\, англ.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
