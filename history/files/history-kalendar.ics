@@ -42,7 +42,25 @@ UID:history-v2-2@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
-SUMMARY:Неделя 3: Мошеннический звонок: разб
+SUMMARY:Неделя 3: Сравниваю нейросети по чис
+ лам
+DESCRIPTION:В конце недели умею: сравнивать д
+ ве модели на одном наборе задач. Делаю: 
+ Даю двум моделям 20 одинаковых задач с и
+ звестным ответом. Источники: Как считат
+ ь точность модели https://developers.google.com/machine-l
+ earning/crash-course/classification/accuracy-precision-recall\; Elements
+  of AI https://www.elementsofai.com/\; Рамка управления 
+ рисками ИИ https://www.nist.gov/itl/ai-risk-management-framewor
+ k
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-3@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Неделя 4: Мошеннический звонок: разб
  ор по шагам
 DESCRIPTION:В конце недели умею: узнавать обм
  ан по пяти признакам и прерывать разгов
@@ -54,11 +72,27 @@ DESCRIPTION:В конце недели умею: узнавать обм
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-3@gamer-se.github.io
+UID:history-v2-4@gamer-se.github.io
 DTSTAMP:20261225T160000Z
-DTSTART;VALUE=DATE:20270201
-DTEND;VALUE=DATE:20270202
-SUMMARY:Неделя 4: Десять главных рисков сайт
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Неделя 5: Пароли и вход с подтвержде
+ нием
+DESCRIPTION:В конце недели умею: защищать поч
+ ту и главные аккаунты вторым шагом. Дел
+ аю: Проверяю свои аккаунты по списку\, п
+ ароли в кадр не попадают. Источники: Тре
+ бования к паролям https://pages.nist.gov/800-63-4/sp800-6
+ 3b.html\; Вход с подтверждением https://www.gosuslugi
+ .ru/help/faq/personal_data/101923
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-5@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Неделя 6: Десять главных рисков сайт
  а
 DESCRIPTION:В конце недели умею: находить час
  тые ошибки на своём сайте. Делаю: Прохож
@@ -69,11 +103,11 @@ DESCRIPTION:В конце недели умею: находить час
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-4@gamer-se.github.io
+UID:history-v2-6@gamer-se.github.io
 DTSTAMP:20261225T160000Z
-DTSTART;VALUE=DATE:20270208
-DTEND;VALUE=DATE:20270209
-SUMMARY:Неделя 5: Первое расширение для Chrome
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Неделя 7: Первое расширение для Chrome
 DESCRIPTION:В конце недели умею: собрать расш
  ирение с одной кнопкой и объяснить его 
  код. Делаю: Собираю расширение по уроку 
@@ -84,11 +118,11 @@ DESCRIPTION:В конце недели умею: собрать расш
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-5@gamer-se.github.io
+UID:history-v2-7@gamer-se.github.io
 DTSTAMP:20261225T160000Z
-DTSTART;VALUE=DATE:20270215
-DTEND;VALUE=DATE:20270216
-SUMMARY:Неделя 6: Git и публикация сайта без с
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Неделя 8: Git и публикация сайта без с
  ервера
 DESCRIPTION:В конце недели умею: сохранять ве
  рсии и публиковать сайт. Делаю: Публику
@@ -100,11 +134,28 @@ DESCRIPTION:В конце недели умею: сохранять ве
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-6@gamer-se.github.io
+UID:history-v2-8@gamer-se.github.io
 DTSTAMP:20261225T160000Z
-DTSTART;VALUE=DATE:20270222
-DTEND;VALUE=DATE:20270223
-SUMMARY:Неделя 7: Запоминание с интервалами
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Неделя 9: Проверяю код\, который напи
+ сал ИИ
+DESCRIPTION:В конце недели умею: писать тесты 
+ до кода и принимать чужой код осознанно
+ . Делаю: Пишу пять тестов\, прошу ИИ напи
+ сать функцию и ищу\, где она ломается. Ис
+ точники: Автоматические тесты https://learn.ja
+ vascript.ru/testing-mocha\; Проверка кода\, созданно
+ го ИИ https://docs.github.com/ru/copilot/tutorials/review-ai-generat
+ ed-code
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-9@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Неделя 10: Запоминание с интервалами
 DESCRIPTION:В конце недели умею: составлять к
  арточки и план повторений. Делаю: Делаю 
  40 карточек по прошлым неделям и повторя
@@ -116,12 +167,26 @@ DESCRIPTION:В конце недели умею: составлять к
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-7@gamer-se.github.io
+UID:history-v2-10@gamer-se.github.io
 DTSTAMP:20261225T160000Z
-DTSTART;VALUE=DATE:20270301
-DTEND;VALUE=DATE:20270302
-SUMMARY:Неделя 8: Как устроен TOEFL и с чего нач
- ать
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Неделя 11: Делают ли игры умнее
+DESCRIPTION:В конце недели умею: отделять пол
+ ьзу игры от обещаний. Делаю: Прохожу уро
+ ки Lichess\, разбираю три свои партии. Источ
+ ники: Переносится ли навык игры https://pmc.nc
+ bi.nlm.nih.gov/articles/PMC5724589/\; Шахматная практик
+ а https://lichess.org/practice
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-11@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Неделя 12: Как устроен TOEFL и с чего на
+ чать
 DESCRIPTION:В конце недели умею: объяснить ус
  тройство экзамена и составить план на м
  есяц. Делаю: Прохожу пробные задания ETS 
@@ -132,28 +197,59 @@ DESCRIPTION:В конце недели умею: объяснить ус
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-8@gamer-se.github.io
+UID:history-v2-12@gamer-se.github.io
 DTSTAMP:20261225T160000Z
-DTSTART;VALUE=DATE:20270308
-DTEND;VALUE=DATE:20270309
-SUMMARY:Неделя 9: Проверяю компанию по откры
- тым данным
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Неделя 13: Письмо и слова для экзамен
+ а
+DESCRIPTION:В конце недели умею: писать связн
+ ый ответ и понимать свой балл. Делаю: Пи
+ шу три ответа на время и переписываю ка
+ ждый. Источники: Что означают баллы TOEFL h
+ ttps://www.ets.org/toefl/test-takers/ibt/scores/understand-scores.html\;
+  Как писать на английском https://owl.purdue.edu/ow
+ l/general_writing/academic_writing/index.html\; Списки Oxford 3000
+  и 5000 https://www.oxfordlearnersdictionaries.com/about/wordlists/oxfo
+ rd3000-5000
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-13@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Неделя 14: Проверяю компанию по откр
+ ытым данным
 DESCRIPTION:В конце недели умею: проверять ко
  мпанию по государственным реестрам. Де
  лаю: Проверяю одну крупную компанию и п
  ишу отчёт на страницу. Источники: Прозр
  ачный бизнес https://pb.nalog.ru/\; Выписки ЕГРЮЛ
-  и ЕГРИП https://egrul.nalog.ru/index.html\; 115-ФЗ об отм
- ывании доходов https://www.consultant.ru/document/cons_doc_
- LAW_32834/
+  и ЕГРИП https://egrul.nalog.ru/index.html\; Знай своего
+  клиента https://cbr.ru/counteraction_m_ter/platform_zsk/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-9@gamer-se.github.io
+UID:history-v2-14@gamer-se.github.io
 DTSTAMP:20261225T160000Z
-DTSTART;VALUE=DATE:20270315
-DTEND;VALUE=DATE:20270316
-SUMMARY:Неделя 10: Риск-ориентированный подх
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:Неделя 15: Читаю отчётность компании
+DESCRIPTION:В конце недели умею: находить в от
+ чётности выручку\, прибыль и долги. Дела
+ ю: Сравниваю отчёты одной компании за т
+ ри года. Источники: Отчётность компаний
+  https://bo.nalog.gov.ru/\; Стандарт отчётности ФСБ
+ У 4/2023 https://www.consultant.ru/document/cons_doc_LAW_472684/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-15@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:Неделя 16: Риск-ориентированный подх
  од
 DESCRIPTION:В конце недели умею: оценивать ри
  ск клиента и объяснять оценку. Делаю: Ст
@@ -166,28 +262,63 @@ DESCRIPTION:В конце недели умею: оценивать ри
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-10@gamer-se.github.io
+UID:history-v2-16@gamer-se.github.io
 DTSTAMP:20261225T160000Z
-DTSTART;VALUE=DATE:20270322
-DTEND;VALUE=DATE:20270323
-SUMMARY:Неделя 11: Урок на 30 минут из одной за
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Неделя 17: Урок на 30 минут из одной за
  метки
 DESCRIPTION:В конце недели умею: собрать урок\
  , где цель\, задание и проверка совпадаю
- т. Делаю: Собираю урок из заметки третье
- й или седьмой недели. Источники: Как пос
- тавить цель урока https://www.cmu.edu/teaching/designteac
- h/design/learningobjectives.html\; Как сделать урок дос
- тупным https://udlguidelines.cast.org/\; Создание курс
- а на Stepik https://stepik.org/course/5207/promo
+ т. Делаю: Собираю урок из заметки четвёр
+ той или десятой недели. Источники: Как п
+ оставить цель урока https://www.cmu.edu/teaching/design
+ teach/design/learningobjectives.html\; Как сделать урок д
+ оступным https://udlguidelines.cast.org/\; Создание ку
+ рса на Stepik https://stepik.org/course/5207/promo
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-11@gamer-se.github.io
+UID:history-v2-17@gamer-se.github.io
 DTSTAMP:20261225T160000Z
-DTSTART;VALUE=DATE:20270329
-DTEND;VALUE=DATE:20270330
-SUMMARY:Неделя 12: Замер до и после внедрения
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:Неделя 18: Проверяю урок на учениках
+DESCRIPTION:В конце недели умею: находить мес
+ то\, где ученик теряется\, и исправлять у
+ рок. Делаю: Провожу урок с тремя людьми 
+ и правлю его после каждого. Источники: П
+ роверка в ходе учёбы и в конце https://www.cmu.e
+ du/teaching/assessment/basics/formative-summative.html\; Когда ИИ
+  вредит учёбе https://www.pnas.org/doi/full/10.1073/pnas.2422
+ 633122
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-18@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Неделя 19: Выбираю процесс для пробы 
+ ИИ
+DESCRIPTION:В конце недели умею: выбирать неб
+ ольшую задачу с низким риском. Делаю: Оц
+ ениваю десять рутинных дел по пользе и 
+ риску\, выбираю одно. Источники: Десять 
+ принципов работы с ИИ https://www.gov.uk/government/pu
+ blications/ai-playbook-for-the-uk-government/artificial-intelligence-pla
+ ybook-for-the-uk-government-html\; Как проводить пробу 
+ ИИ https://www.nao.org.uk/wp-content/uploads/2026/05/good-practice-gui
+ de-for-organisations-using-ai.pdf\; Рамка управления ри
+ сками ИИ https://www.nist.gov/itl/ai-risk-management-framework
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-19@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:Неделя 20: Замер до и после внедрения
   ИИ
 DESCRIPTION:В конце недели умею: измерять пол
  ьзу ИИ\, а не верить ощущению. Делаю: Дел
@@ -200,7 +331,7 @@ DESCRIPTION:В конце недели умею: измерять пол
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-12@gamer-se.github.io
+UID:history-v2-20@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
@@ -210,7 +341,7 @@ DESCRIPTION:Пишу по памяти четыре части запро
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-13@gamer-se.github.io
+UID:history-v2-21@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
@@ -220,108 +351,188 @@ DESCRIPTION:Разбираю 10 примеров: можно\, обезл
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-14@gamer-se.github.io
+UID:history-v2-22@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Проверка себя\, неделя 3
-DESCRIPTION:Называю пять признаков по памяти 
- и нахожу их в новом примере
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:history-v2-15@gamer-se.github.io
-DTSTAMP:20261225T160000Z
-DTSTART;VALUE=DATE:20270207
-DTEND;VALUE=DATE:20270208
-SUMMARY:Проверка себя\, неделя 4
-DESCRIPTION:Объясняю каждый из 10 рисков одной
-  фразой. Повторяю недели 1–3
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:history-v2-16@gamer-se.github.io
-DTSTAMP:20261225T160000Z
-DTSTART;VALUE=DATE:20270214
-DTEND;VALUE=DATE:20270215
-SUMMARY:Проверка себя\, неделя 5
-DESCRIPTION:Объясняю вслух каждую строку без 
- подсказок
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:history-v2-17@gamer-se.github.io
-DTSTAMP:20261225T160000Z
-DTSTART;VALUE=DATE:20270221
-DTEND;VALUE=DATE:20270222
-SUMMARY:Проверка себя\, неделя 6
-DESCRIPTION:Повторяю весь путь на новой папке
-  без конспекта
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:history-v2-18@gamer-se.github.io
-DTSTAMP:20261225T160000Z
-DTSTART;VALUE=DATE:20270228
-DTEND;VALUE=DATE:20270301
-SUMMARY:Проверка себя\, неделя 7
-DESCRIPTION:Вспоминаю ответы до того\, как отк
- рыть карточку\, и считаю долю
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:history-v2-19@gamer-se.github.io
-DTSTAMP:20261225T160000Z
-DTSTART;VALUE=DATE:20270307
-DTEND;VALUE=DATE:20270308
-SUMMARY:Проверка себя\, неделя 8
-DESCRIPTION:Рассказываю о четырёх разделах п
- о-английски за две минуты. Повторяю нед
- ели 5–7
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:history-v2-20@gamer-se.github.io
-DTSTAMP:20261225T160000Z
-DTSTART;VALUE=DATE:20270314
-DTEND;VALUE=DATE:20270315
-SUMMARY:Проверка себя\, неделя 9
-DESCRIPTION:Повторяю проверку на другой комп
- ании по памяти
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:history-v2-21@gamer-se.github.io
-DTSTAMP:20261225T160000Z
-DTSTART;VALUE=DATE:20270321
-DTEND;VALUE=DATE:20270322
-SUMMARY:Проверка себя\, неделя 10
-DESCRIPTION:Оцениваю 10 учебных случаев и срав
- ниваю с первой оценкой
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:history-v2-22@gamer-se.github.io
-DTSTAMP:20261225T160000Z
-DTSTART;VALUE=DATE:20270328
-DTEND;VALUE=DATE:20270329
-SUMMARY:Проверка себя\, неделя 11
-DESCRIPTION:Даю урок одному человеку и смотрю
- \, решит ли он задание
+DESCRIPTION:Объясняю по памяти\, чем доля верн
+ ых ответов отличается от полноты
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:history-v2-23@gamer-se.github.io
 DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Проверка себя\, неделя 4
+DESCRIPTION:Называю пять признаков по памяти 
+ и нахожу их в новом примере
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-24@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Проверка себя\, неделя 5
+DESCRIPTION:Называю по памяти четыре правила 
+ NIST о паролях
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-25@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Проверка себя\, неделя 6
+DESCRIPTION:Объясняю каждый из 10 рисков одной
+  фразой. Повторяю недели 1–5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-26@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Проверка себя\, неделя 7
+DESCRIPTION:Объясняю вслух каждую строку без 
+ подсказок
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-27@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Проверка себя\, неделя 8
+DESCRIPTION:Повторяю весь путь на новой папке
+  без конспекта
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-28@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Проверка себя\, неделя 9
+DESCRIPTION:Объясняю\, что проверяет каждый т
+ ест. Повторяю недели 7 и 8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-29@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Проверка себя\, неделя 10
+DESCRIPTION:Вспоминаю ответы до того\, как отк
+ рыть карточку\, и считаю долю
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-30@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Проверка себя\, неделя 11
+DESCRIPTION:Объясняю на примере\, чем близкий 
+ перенос отличается от далёкого
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-31@gamer-se.github.io
+DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Проверка себя\, неделя 12
+DESCRIPTION:Рассказываю о четырёх разделах п
+ о-английски за две минуты. Повторяю нед
+ ели 7–11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-32@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Проверка себя\, неделя 13
+DESCRIPTION:Через два дня пишу на ту же тему б
+ ез черновика
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-33@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Проверка себя\, неделя 14
+DESCRIPTION:Повторяю проверку на другой комп
+ ании по памяти
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-34@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Проверка себя\, неделя 15
+DESCRIPTION:По памяти рисую схему: баланс\, от
+ чёт о результатах\, приложения
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-35@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Проверка себя\, неделя 16
+DESCRIPTION:Оцениваю 10 учебных случаев и срав
+ ниваю с первой оценкой
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-36@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Проверка себя\, неделя 17
+DESCRIPTION:Даю урок одному человеку и смотрю
+ \, решит ли он задание
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-37@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Проверка себя\, неделя 18
+DESCRIPTION:Сравниваю\, что я ожидал и где люд
+ и ошиблись на деле
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-38@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Проверка себя\, неделя 19
+DESCRIPTION:Называю по памяти пять условий\, п
+ ри которых пробу надо остановить
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-39@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Проверка себя\, неделя 20
 DESCRIPTION:Итоговая проверка: по три вопроса
   из каждой недели
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-24@gamer-se.github.io
+UID:history-v2-40@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
@@ -336,7 +547,7 @@ DESCRIPTION:Что узнаю: Модель подбирает продо
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-25@gamer-se.github.io
+UID:history-v2-41@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
@@ -350,7 +561,7 @@ DESCRIPTION:Что узнаю: В запросе четыре части:
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-26@gamer-se.github.io
+UID:history-v2-42@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
@@ -363,7 +574,7 @@ DESCRIPTION:Что узнаю: Чем отличаются универс
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-27@gamer-se.github.io
+UID:history-v2-43@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
@@ -377,7 +588,7 @@ DESCRIPTION:Что узнаю: Модель может уверенно
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-28@gamer-se.github.io
+UID:history-v2-44@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
@@ -389,7 +600,7 @@ DESCRIPTION:Что узнаю: Личная тема без урока.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-29@gamer-se.github.io
+UID:history-v2-45@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
@@ -402,7 +613,7 @@ DESCRIPTION:Что узнаю: Итог самопроверки: ско
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-30@gamer-se.github.io
+UID:history-v2-46@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
@@ -417,7 +628,7 @@ DESCRIPTION:Что узнаю: Личные данные — это вс
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-31@gamer-se.github.io
+UID:history-v2-47@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
@@ -432,7 +643,7 @@ DESCRIPTION:Что узнаю: Закон запрещает обраба
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-32@gamer-se.github.io
+UID:history-v2-48@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
@@ -446,7 +657,7 @@ DESCRIPTION:Что узнаю: Что каждый документ го
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-33@gamer-se.github.io
+UID:history-v2-49@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
@@ -460,7 +671,7 @@ DESCRIPTION:Что узнаю: После обезличивания бе
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-34@gamer-se.github.io
+UID:history-v2-50@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
@@ -472,7 +683,7 @@ DESCRIPTION:Что узнаю: Личная тема без урока.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-35@gamer-se.github.io
+UID:history-v2-51@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
@@ -485,62 +696,61 @@ DESCRIPTION:Что узнаю: Итог самопроверки: ско
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-36@gamer-se.github.io
+UID:history-v2-52@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
-SUMMARY:Заметка: Одна фраза\, которая выдаёт
-  обман
-DESCRIPTION:Что узнаю: Банк России не открыва
- ет счета гражданам\, «безопасного счёта
- » нет. Чем полезно: Можно сразу положить
-  трубку и не спорить. Площадки: Instagram\, YouT
- ube\, ВКонтакте. Язык: рус\, англ.
+SUMMARY:Заметка: Одна удачная проверка ниче
+ го не доказывает
+DESCRIPTION:Что узнаю: Нужен набор задач с изв
+ естными ответами\, а не один пример. Чем 
+ полезно: Не выберете сервис по случайно
+ му впечатлению. Площадки: Instagram\, YouTube\, В
+ Контакте. Язык: рус\, англ.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-37@gamer-se.github.io
+UID:history-v2-53@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
-SUMMARY:Презентация: Мошеннический звонок: 
- разбор по шагам
-DESCRIPTION:Что узнаю: Пять признаков: вышли с
- ами\, говорят о деньгах\, просят данные\, 
- пугают или радуют\, торопят. Чем полезно
- : Памятка для себя и родителей. Площадки
- : YouTube\, ВКонтакте\, Stepik. Язык: рус\, англ.
+SUMMARY:Презентация: Сравниваю две нейросе
+ ти честно
+DESCRIPTION:Что узнаю: Одни и те же задачи\, од
+ ин запрос\, оценка по заранее записанны
+ м правилам. Чем полезно: Порядок сравне
+ ния\, который можно повторить. Площадки:
+  YouTube\, ВКонтакте\, Stepik. Язык: рус\, англ.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-38@gamer-se.github.io
+UID:history-v2-54@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-SUMMARY:Карусель: Куда смотреть\, если звоня
- т «из банка»
-DESCRIPTION:Что узнаю: Банк России публикует 
- новые схемы с датой и советом. Чем полез
- но: Свежие схемы из первых рук\, а не из п
- ересылок. Площадки: Instagram\, ВКонтакте\, Git
- Book. Язык: рус\, англ.
+SUMMARY:Карусель: Три числа\, которые путают
+DESCRIPTION:Что узнаю: Доля верных ответов\, п
+ олнота и точность отвечают на разные во
+ просы. Чем полезно: Поймёте\, что скрыва
+ ется за рекламной цифрой. Площадки: Instagr
+ am\, ВКонтакте\, GitBook. Язык: рус\, англ.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-39@gamer-se.github.io
+UID:history-v2-55@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
-SUMMARY:Заметка: Кладу трубку и звоню сам
-DESCRIPTION:Что узнаю: Номер банка надо брать 
- с карты или официального сайта. Чем пол
- езно: Проверка\, которую мошенник не мож
- ет подделать в разговоре. Площадки: Instagr
- am\, YouTube\, ВКонтакте. Язык: рус\, англ.
+SUMMARY:Заметка: Модель нашла не всё
+DESCRIPTION:Что узнаю: Полнота показывает\, ка
+ кую часть нужного модель действительно
+  нашла. Чем полезно: Заметите пропуски\, 
+ а не только ошибки. Площадки: Instagram\, YouTube
+ \, ВКонтакте. Язык: рус\, англ.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-40@gamer-se.github.io
+UID:history-v2-56@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
@@ -552,7 +762,7 @@ DESCRIPTION:Что узнаю: Личная тема без урока.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-41@gamer-se.github.io
+UID:history-v2-57@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
@@ -565,63 +775,62 @@ DESCRIPTION:Что узнаю: Итог самопроверки: ско
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-42@gamer-se.github.io
+UID:history-v2-58@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
-SUMMARY:Заметка: Чужая страница открылась п
- о ссылке
-DESCRIPTION:Что узнаю: На первом месте в списк
- е OWASP ошибки в правах доступа. Чем полез
- но: Проверите\, не видны ли всем ваши зак
- рытые файлы. Площадки: Instagram\, YouTube\, ВКон
- такте. Язык: рус\, англ.
+SUMMARY:Заметка: Одна фраза\, которая выдаёт
+  обман
+DESCRIPTION:Что узнаю: Банк России не открыва
+ ет счета гражданам\, «безопасного счёта
+ » нет. Чем полезно: Можно сразу положить
+  трубку и не спорить. Площадки: Instagram\, YouT
+ ube\, ВКонтакте. Язык: рус\, англ.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-43@gamer-se.github.io
+UID:history-v2-59@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
-SUMMARY:Презентация: Десять главных рисков 
- сайта
-DESCRIPTION:Что узнаю: Второе место занимают 
- неверные настройки\, третье чужой код в
- нутри программы. Чем полезно: Порядок\, 
- в котором стоит проверять свой сайт. Пл
- ощадки: YouTube\, ВКонтакте\, Stepik. Язык: рус\, 
- англ.
+SUMMARY:Презентация: Мошеннический звонок: 
+ разбор по шагам
+DESCRIPTION:Что узнаю: Пять признаков: вышли с
+ ами\, говорят о деньгах\, просят данные\, 
+ пугают или радуют\, торопят. Чем полезно
+ : Памятка для себя и родителей. Площадки
+ : YouTube\, ВКонтакте\, Stepik. Язык: рус\, англ.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-44@gamer-se.github.io
+UID:history-v2-60@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
-SUMMARY:Карусель: Список OWASP простыми слова
- ми
-DESCRIPTION:Что узнаю: Что значит каждый из 10 
- пунктов на бытовом примере. Чем полезно
- : Поймёте отчёт специалиста и зададите 
- верный вопрос. Площадки: Instagram\, ВКонтак
- те\, GitBook. Язык: рус\, англ.
+SUMMARY:Карусель: Куда смотреть\, если звоня
+ т «из банка»
+DESCRIPTION:Что узнаю: Банк России публикует 
+ новые схемы с датой и советом. Чем полез
+ но: Свежие схемы из первых рук\, а не из п
+ ересылок. Площадки: Instagram\, ВКонтакте\, Git
+ Book. Язык: рус\, англ.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-45@gamer-se.github.io
+UID:history-v2-61@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
-SUMMARY:Заметка: Где учиться взлому законно
-DESCRIPTION:Что узнаю: У PortSwigger есть бесплатны
- е стенды\, созданные для тренировки. Чем
-  полезно: Практика без риска нарушить з
- акон. Площадки: Instagram\, YouTube\, ВКонтакте. Я
- зык: рус\, англ.
+SUMMARY:Заметка: Кладу трубку и звоню сам
+DESCRIPTION:Что узнаю: Номер банка надо брать 
+ с карты или официального сайта. Чем пол
+ езно: Проверка\, которую мошенник не мож
+ ет подделать в разговоре. Площадки: Instagr
+ am\, YouTube\, ВКонтакте. Язык: рус\, англ.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-46@gamer-se.github.io
+UID:history-v2-62@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
@@ -633,7 +842,7 @@ DESCRIPTION:Что узнаю: Личная тема без урока.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-47@gamer-se.github.io
+UID:history-v2-63@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
@@ -646,64 +855,62 @@ DESCRIPTION:Что узнаю: Итог самопроверки: ско
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-48@gamer-se.github.io
+UID:history-v2-64@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
-SUMMARY:Заметка: Расширение начинается с од
- ного файла
-DESCRIPTION:Что узнаю: Обязателен только manifest
- .json: в нём имя\, права и список файлов. Че
- м полезно: Поймёте\, из чего состоит люб
- ое расширение. Площадки: Instagram\, YouTube\, ВК
- онтакте. Язык: рус\, англ.
+SUMMARY:Заметка: Менять пароль каждые три м
+ есяца не нужно
+DESCRIPTION:Что узнаю: NIST запрещает требовать
+  регулярную смену\, если нет признаков в
+ злома. Чем полезно: Меньше лишней работ
+ ы и меньше паролей на бумажке. Площадки:
+  Instagram\, YouTube\, ВКонтакте. Язык: рус\, англ.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-49@gamer-se.github.io
+UID:history-v2-65@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:Презентация: Первое расширение для 
- Chrome
-DESCRIPTION:Что узнаю: Как связаны кнопка\, ск
- рипт на странице и фоновая часть. Чем по
- лезно: Повторите за мной и получите раб
- очую кнопку. Площадки: YouTube\, ВКонтакте\, 
- Stepik. Язык: рус\, англ.
+SUMMARY:Презентация: Пароли и вход с подтве
+ рждением
+DESCRIPTION:Что узнаю: Длина важнее набора зн
+ ачков: от 15 знаков\, если пароль единств
+ енная защита. Чем полезно: Поймёте\, как 
+ придумать надёжный пароль. Площадки: YouT
+ ube\, ВКонтакте\, Stepik. Язык: рус\, англ.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-50@gamer-se.github.io
+UID:history-v2-66@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
-SUMMARY:Карусель: Документация\, по которой 
- я учусь
-DESCRIPTION:Что узнаю: Какие уроки Chrome и главы
-  учебника нужны новичку. Чем полезно: Ко
- роткий путь вместо чтения всего подряд.
-  Площадки: Instagram\, ВКонтакте\, GitBook. Язык: 
- рус\, англ.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:history-v2-51@gamer-se.github.io
-DTSTAMP:20261225T160000Z
-DTSTART;VALUE=DATE:20270212
-DTEND;VALUE=DATE:20270213
-SUMMARY:Заметка: Какие разрешения просит ра
- сширение и зачем
-DESCRIPTION:Что узнаю: Права перечислены зара
- нее\, а весь код должен лежать внутри ра
- сширения. Чем полезно: Сможете отказать
- ся от расширения\, которое просит лишне
- е. Площадки: Instagram\, YouTube\, ВКонтакте. Язык
+SUMMARY:Карусель: Четыре способа подтверди
+ ть вход на Госуслуги
+DESCRIPTION:Что узнаю: Смс\, код в MAX\, одноразо
+ вый код из приложения и биометрия. Чем п
+ олезно: Выберете способ под свой телефо
+ н. Площадки: Instagram\, ВКонтакте\, GitBook. Язык
  : рус\, англ.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-52@gamer-se.github.io
+UID:history-v2-67@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Заметка: Что пароль не остановит
+DESCRIPTION:Что узнаю: Даже длинный пароль мо
+ жно самому ввести на поддельной страни
+ це. Чем полезно: Проверите адрес сайта д
+ о ввода пароля. Площадки: Instagram\, YouTube\, ВК
+ онтакте. Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-68@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
@@ -715,7 +922,7 @@ DESCRIPTION:Что узнаю: Личная тема без урока.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-53@gamer-se.github.io
+UID:history-v2-69@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
@@ -728,61 +935,63 @@ DESCRIPTION:Что узнаю: Итог самопроверки: ско
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-54@gamer-se.github.io
+UID:history-v2-70@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
-SUMMARY:Заметка: Вернул удалённый файл
-DESCRIPTION:Что узнаю: Git хранит снимки всего 
- проекта\, а не список правок. Чем полезн
- о: Можно пробовать новое и не бояться по
- терять старое. Площадки: Instagram\, YouTube\, ВК
- онтакте. Язык: рус\, англ.
+SUMMARY:Заметка: Чужая страница открылась п
+ о ссылке
+DESCRIPTION:Что узнаю: На первом месте в списк
+ е OWASP ошибки в правах доступа. Чем полез
+ но: Проверите\, не видны ли всем ваши зак
+ рытые файлы. Площадки: Instagram\, YouTube\, ВКон
+ такте. Язык: рус\, англ.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-55@gamer-se.github.io
+UID:history-v2-71@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
-SUMMARY:Презентация: Git и публикация сайта б
- ез сервера
-DESCRIPTION:Что узнаю: У файла три состояния: 
- изменён\, подготовлен\, сохранён в истор
- ии. Чем полезно: Свой сайт без оплаты се
- рвера. Площадки: YouTube\, ВКонтакте\, Stepik. Я
+SUMMARY:Презентация: Десять главных рисков 
+ сайта
+DESCRIPTION:Что узнаю: Второе место занимают 
+ неверные настройки\, третье чужой код в
+ нутри программы. Чем полезно: Порядок\, 
+ в котором стоит проверять свой сайт. Пл
+ ощадки: YouTube\, ВКонтакте\, Stepik. Язык: рус\, 
+ англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-72@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Карусель: Список OWASP простыми слова
+ ми
+DESCRIPTION:Что узнаю: Что значит каждый из 10 
+ пунктов на бытовом примере. Чем полезно
+ : Поймёте отчёт специалиста и зададите 
+ верный вопрос. Площадки: Instagram\, ВКонтак
+ те\, GitBook. Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-73@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Заметка: Где учиться взлому законно
+DESCRIPTION:Что узнаю: У PortSwigger есть бесплатны
+ е стенды\, созданные для тренировки. Чем
+  полезно: Практика без риска нарушить з
+ акон. Площадки: Instagram\, YouTube\, ВКонтакте. Я
  зык: рус\, англ.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-56@gamer-se.github.io
-DTSTAMP:20261225T160000Z
-DTSTART;VALUE=DATE:20270218
-DTEND;VALUE=DATE:20270219
-SUMMARY:Карусель: Pro Git: с каких глав начать
-DESCRIPTION:Что узнаю: Для старта хватает пер
- вых глав\, книга бесплатна на русском. Ч
- ем полезно: Не утонете в толстой книге. 
- Площадки: Instagram\, ВКонтакте\, GitBook. Язык: р
- ус\, англ.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:history-v2-57@gamer-se.github.io
-DTSTAMP:20261225T160000Z
-DTSTART;VALUE=DATE:20270219
-DTEND;VALUE=DATE:20270220
-SUMMARY:Заметка: Как мой сайт выглядит на чу
- жом телефоне
-DESCRIPTION:Что узнаю: Страница должна сама п
- одстраиваться под ширину экрана. Чем по
- лезно: Проверите свой сайт до того\, как 
- его закроет посетитель. Площадки: Instagram\
- , YouTube\, ВКонтакте. Язык: рус\, англ.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:history-v2-58@gamer-se.github.io
+UID:history-v2-74@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
@@ -794,7 +1003,7 @@ DESCRIPTION:Что узнаю: Личная тема без урока.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-59@gamer-se.github.io
+UID:history-v2-75@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
@@ -807,64 +1016,64 @@ DESCRIPTION:Что узнаю: Итог самопроверки: ско
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-60@gamer-se.github.io
+UID:history-v2-76@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
-SUMMARY:Заметка: 30 слов: сколько помню через
-  день
-DESCRIPTION:Что узнаю: Вспоминать полезнее\, ч
- ем перечитывать. Чем полезно: То же врем
- я на учёбу\, а в памяти остаётся больше. 
- Площадки: Instagram\, YouTube\, ВКонтакте. Язык: р
- ус\, англ.
+SUMMARY:Заметка: Расширение начинается с од
+ ного файла
+DESCRIPTION:Что узнаю: Обязателен только manifest
+ .json: в нём имя\, права и список файлов. Че
+ м полезно: Поймёте\, из чего состоит люб
+ ое расширение. Площадки: Instagram\, YouTube\, ВК
+ онтакте. Язык: рус\, англ.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-61@gamer-se.github.io
+UID:history-v2-77@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
-SUMMARY:Презентация: Запоминание с интерва
- лами
-DESCRIPTION:Что узнаю: Из 10 приёмов высшую оце
- нку получили два: самопроверка и повтор
- ы с перерывами. Чем полезно: Поймёте\, на
-  что тратить время перед экзаменом. Пло
- щадки: YouTube\, ВКонтакте\, Stepik. Язык: рус\, а
- нгл.
+SUMMARY:Презентация: Первое расширение для 
+ Chrome
+DESCRIPTION:Что узнаю: Как связаны кнопка\, ск
+ рипт на странице и фоновая часть. Чем по
+ лезно: Повторите за мной и получите раб
+ очую кнопку. Площадки: YouTube\, ВКонтакте\, 
+ Stepik. Язык: рус\, англ.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-62@gamer-se.github.io
+UID:history-v2-78@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
-SUMMARY:Карусель: Шесть стратегий учёбы
-DESCRIPTION:Что узнаю: Перерывы\, вспоминание\
- , вопросы «почему»\, чередование\, приме
- ры\, схемы. Чем полезно: Выберете приём п
- од свой предмет. Площадки: Instagram\, ВКонта
- кте\, GitBook. Язык: рус\, англ.
+SUMMARY:Карусель: Документация\, по которой 
+ я учусь
+DESCRIPTION:Что узнаю: Какие уроки Chrome и главы
+  учебника нужны новичку. Чем полезно: Ко
+ роткий путь вместо чтения всего подряд.
+  Площадки: Instagram\, ВКонтакте\, GitBook. Язык: 
+ рус\, англ.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-63@gamer-se.github.io
+UID:history-v2-79@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
-SUMMARY:Заметка: Карточка плохая и карточка
-  хорошая
-DESCRIPTION:Что узнаю: Узнать слово и вспомни
- ть его — разные навыки\, для них нужны р
- азные карточки. Чем полезно: Колода\, ко
- торая учит говорить\, а не только узнава
- ть. Площадки: Instagram\, YouTube\, ВКонтакте. Язы
- к: рус\, англ.
+SUMMARY:Заметка: Какие разрешения просит ра
+ сширение и зачем
+DESCRIPTION:Что узнаю: Права перечислены зара
+ нее\, а весь код должен лежать внутри ра
+ сширения. Чем полезно: Сможете отказать
+ ся от расширения\, которое просит лишне
+ е. Площадки: Instagram\, YouTube\, ВКонтакте. Язык
+ : рус\, англ.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-64@gamer-se.github.io
+UID:history-v2-80@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
@@ -876,7 +1085,7 @@ DESCRIPTION:Что узнаю: Личная тема без урока.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-65@gamer-se.github.io
+UID:history-v2-81@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
@@ -889,61 +1098,61 @@ DESCRIPTION:Что узнаю: Итог самопроверки: ско
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-66@gamer-se.github.io
+UID:history-v2-82@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
-SUMMARY:Заметка: Минута моего ответа на анг
- лийском
-DESCRIPTION:Что узнаю: В устной части 11 задани
- й примерно на 8 минут. Чем полезно: Поймё
- те\, к какому темпу готовиться. Площадки
- : Instagram\, YouTube\, ВКонтакте. Язык: рус\, англ.
+SUMMARY:Заметка: Вернул удалённый файл
+DESCRIPTION:Что узнаю: Git хранит снимки всего 
+ проекта\, а не список правок. Чем полезн
+ о: Можно пробовать новое и не бояться по
+ терять старое. Площадки: Instagram\, YouTube\, ВК
+ онтакте. Язык: рус\, англ.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-67@gamer-se.github.io
+UID:history-v2-83@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-SUMMARY:Презентация: Как устроен TOEFL и с чег
- о начать
-DESCRIPTION:Что узнаю: Четыре раздела\, задани
- я подстраиваются под ответы\, оценка от 
- 1 до 6. Чем полезно: Не будете готовиться 
- к старой версии экзамена. Площадки: YouTube
- \, ВКонтакте\, Stepik. Язык: рус\, англ.
+SUMMARY:Презентация: Git и публикация сайта б
+ ез сервера
+DESCRIPTION:Что узнаю: У файла три состояния: 
+ изменён\, подготовлен\, сохранён в истор
+ ии. Чем полезно: Свой сайт без оплаты се
+ рвера. Площадки: YouTube\, ВКонтакте\, Stepik. Я
+ зык: рус\, англ.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-68@gamer-se.github.io
+UID:history-v2-84@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
-SUMMARY:Карусель: Бесплатные материалы для 
- подготовки
-DESCRIPTION:Что узнаю: Что дают ETS и университ
- ет Пердью без оплаты. Чем полезно: Начнё
- те без покупки курса. Площадки: Instagram\, В
- Контакте\, GitBook. Язык: рус\, англ.
+SUMMARY:Карусель: Pro Git: с каких глав начать
+DESCRIPTION:Что узнаю: Для старта хватает пер
+ вых глав\, книга бесплатна на русском. Ч
+ ем полезно: Не утонете в толстой книге. 
+ Площадки: Instagram\, ВКонтакте\, GitBook. Язык: р
+ ус\, англ.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-69@gamer-se.github.io
+UID:history-v2-85@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
-SUMMARY:Заметка: Письмо на экзамене: три вид
- а заданий
-DESCRIPTION:Что узнаю: Собрать предложение\, н
- аписать письмо\, ответить в обсуждении. 
- Чем полезно: Потренируете то\, что дейст
- вительно спросят. Площадки: Instagram\, YouTube\,
-  ВКонтакте. Язык: рус\, англ.
+SUMMARY:Заметка: Как мой сайт выглядит на чу
+ жом телефоне
+DESCRIPTION:Что узнаю: Страница должна сама п
+ одстраиваться под ширину экрана. Чем по
+ лезно: Проверите свой сайт до того\, как 
+ его закроет посетитель. Площадки: Instagram\
+ , YouTube\, ВКонтакте. Язык: рус\, англ.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-70@gamer-se.github.io
+UID:history-v2-86@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
@@ -955,7 +1164,7 @@ DESCRIPTION:Что узнаю: Личная тема без урока.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-71@gamer-se.github.io
+UID:history-v2-87@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
@@ -968,63 +1177,62 @@ DESCRIPTION:Что узнаю: Итог самопроверки: ско
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-72@gamer-se.github.io
+UID:history-v2-88@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
-SUMMARY:Заметка: Что видно о компании беспл
- атно
-DESCRIPTION:Что узнаю: Налоговая показывает р
- уководителя\, адрес\, участие в других ф
- ирмах и запреты. Чем полезно: Проверите 
- работодателя до выхода на работу. Площа
- дки: Instagram\, YouTube\, ВКонтакте. Язык: рус\, а
- нгл.
+SUMMARY:Заметка: Код работает\, но решает не 
+ ту задачу
+DESCRIPTION:Что узнаю: GitHub советует спросить\,
+  решает ли код нужную проблему. Чем поле
+ зно: Не примете работу только потому\, ч
+ то она запускается. Площадки: Instagram\, YouTub
+ e\, ВКонтакте. Язык: рус\, англ.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-73@gamer-se.github.io
+UID:history-v2-89@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
-SUMMARY:Презентация: Проверяю компанию по о
- ткрытым данным
-DESCRIPTION:Что узнаю: Порядок проверки: выпи
- ска\, «Прозрачный бизнес»\, вывод с дато
- й. Чем полезно: Готовый порядок действи
- й перед договором. Площадки: YouTube\, ВКонт
- акте\, Stepik. Язык: рус\, англ.
+SUMMARY:Презентация: Проверяю код\, который 
+ написал ИИ
+DESCRIPTION:Что узнаю: Сначала описание того\,
+  что должно получиться\, потом сам код. Ч
+ ем полезно: Порядок\, который подходит и
+  для заказа у человека. Площадки: YouTube\, В
+ Контакте\, Stepik. Язык: рус\, англ.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-74@gamer-se.github.io
+UID:history-v2-90@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
-SUMMARY:Карусель: Реестры\, где проверяют ко
- мпанию
-DESCRIPTION:Что узнаю: Какой вопрос задавать 
- каждому государственному сервису. Чем 
- полезно: Не нужно платить за сведения\, 
- которые открыты. Площадки: Instagram\, ВКонт
+SUMMARY:Карусель: Из чего состоит хороший т
+ ест
+DESCRIPTION:Что узнаю: Один тест проверяет од
+ ну вещь. Чем полезно: Сразу видно\, что и
+ менно сломалось. Площадки: Instagram\, ВКонт
  акте\, GitBook. Язык: рус\, англ.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-75@gamer-se.github.io
+UID:history-v2-91@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
-SUMMARY:Заметка: Читаю выписку из ЕГРЮЛ
-DESCRIPTION:Что узнаю: Где в выписке директор\
- , адрес и отметки о недостоверности. Чем
-  полезно: Заметите тревожный признак са
- ми. Площадки: Instagram\, YouTube\, ВКонтакте. Язы
- к: рус\, англ.
+SUMMARY:Заметка: Пустая строка сломала прог
+ рамму
+DESCRIPTION:Что узнаю: Ошибки чаще прячутся в 
+ крайних случаях\, которые забыли описат
+ ь. Чем полезно: Список случаев\, которые 
+ стоит проверить у себя. Площадки: Instagram\,
+  YouTube\, ВКонтакте. Язык: рус\, англ.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-76@gamer-se.github.io
+UID:history-v2-92@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
@@ -1037,7 +1245,7 @@ DESCRIPTION:Что узнаю: Личная тема без урока.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-77@gamer-se.github.io
+UID:history-v2-93@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
@@ -1050,64 +1258,64 @@ DESCRIPTION:Что узнаю: Итог самопроверки: ско
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-78@gamer-se.github.io
+UID:history-v2-94@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
-SUMMARY:Заметка: Почему всех не проверяют о
- динаково
-DESCRIPTION:Что узнаю: Меры должны быть сораз
- мерны риску. Чем полезно: Поймёте\, поче
- му банк спрашивает одного подробнее\, ч
- ем другого. Площадки: Instagram\, YouTube\, ВКонт
- акте. Язык: рус\, англ.
+SUMMARY:Заметка: 30 слов: сколько помню через
+  день
+DESCRIPTION:Что узнаю: Вспоминать полезнее\, ч
+ ем перечитывать. Чем полезно: То же врем
+ я на учёбу\, а в памяти остаётся больше. 
+ Площадки: Instagram\, YouTube\, ВКонтакте. Язык: р
+ ус\, англ.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-79@gamer-se.github.io
+UID:history-v2-95@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
-SUMMARY:Презентация: Риск-ориентированный 
- подход
-DESCRIPTION:Что узнаю: При низком риске FATF поо
- щряет упрощённые меры. Чем полезно: Осн
- ова для собеседования в комплаенс. Площ
- адки: YouTube\, ВКонтакте\, Stepik. Язык: рус\, ан
- гл.
+SUMMARY:Презентация: Запоминание с интерва
+ лами
+DESCRIPTION:Что узнаю: Из 10 приёмов высшую оце
+ нку получили два: самопроверка и повтор
+ ы с перерывами. Чем полезно: Поймёте\, на
+  что тратить время перед экзаменом. Пло
+ щадки: YouTube\, ВКонтакте\, Stepik. Язык: рус\, а
+ нгл.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-80@gamer-se.github.io
+UID:history-v2-96@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
-SUMMARY:Карусель: Документы\, с которых начи
- нают в комплаенсе
-DESCRIPTION:Что узнаю: Рекомендации FATF обновл
- яли в июне 2026 года\, поэтому важна дата р
- едакции. Чем полезно: Не сошлётесь на ст
- арую версию. Площадки: Instagram\, ВКонтакте\
- , GitBook. Язык: рус\, англ.
+SUMMARY:Карусель: Шесть стратегий учёбы
+DESCRIPTION:Что узнаю: Перерывы\, вспоминание\
+ , вопросы «почему»\, чередование\, приме
+ ры\, схемы. Чем полезно: Выберете приём п
+ од свой предмет. Площадки: Instagram\, ВКонта
+ кте\, GitBook. Язык: рус\, англ.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-81@gamer-se.github.io
+UID:history-v2-97@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
-SUMMARY:Заметка: Ложная тревога: чем она вре
- дит
-DESCRIPTION:Что узнаю: Лишняя проверка мешает
-  честному клиенту и отнимает силы у нас
- тоящего риска. Чем полезно: Сможете объ
- яснить\, почему «проверять всех» не вых
- од. Площадки: Instagram\, YouTube\, ВКонтакте. Язы
+SUMMARY:Заметка: Карточка плохая и карточка
+  хорошая
+DESCRIPTION:Что узнаю: Узнать слово и вспомни
+ ть его — разные навыки\, для них нужны р
+ азные карточки. Чем полезно: Колода\, ко
+ торая учит говорить\, а не только узнава
+ ть. Площадки: Instagram\, YouTube\, ВКонтакте. Язы
  к: рус\, англ.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-82@gamer-se.github.io
+UID:history-v2-98@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
@@ -1120,7 +1328,7 @@ DESCRIPTION:Что узнаю: Личная тема без урока.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-83@gamer-se.github.io
+UID:history-v2-99@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
@@ -1133,60 +1341,60 @@ DESCRIPTION:Что узнаю: Итог самопроверки: ско
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-84@gamer-se.github.io
+UID:history-v2-100@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
-SUMMARY:Заметка: Цель урока одной фразой
-DESCRIPTION:Что узнаю: Цель начинается с «уче
- ник сможет» и глагола действия. Чем пол
- езно: Поймёте\, стоит ли тратить время н
- а курс. Площадки: Instagram\, YouTube\, ВКонтакте.
+SUMMARY:Заметка: Проиграл и нашёл ход\, где в
+ сё решилось
+DESCRIPTION:Что узнаю: Разбор своей ошибки уч
+ ит больше\, чем ещё одна партия подряд. Ч
+ ем полезно: Приём подходит для любого н
+ авыка. Площадки: Instagram\, YouTube\, ВКонтакте. 
+ Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-101@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Презентация: Делают ли игры умнее
+DESCRIPTION:Что узнаю: Обзор 2017 года: занятия 
+ шахматами не дают надёжного роста друг
+ их способностей. Чем полезно: Не заплат
+ ите за обещание «развить мозг». Площадк
+ и: YouTube\, ВКонтакте\, Stepik. Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-102@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Карусель: С чего начать в шахматах
+DESCRIPTION:Что узнаю: Маты\, связка\, вилка: бе
+ сплатные уроки по темам. Чем полезно: Го
+ товый порядок занятий для новичка. Площ
+ адки: Instagram\, ВКонтакте\, GitBook. Язык: рус\, 
+ англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-103@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Заметка: Зачем тогда играть
+DESCRIPTION:Что узнаю: Навык растёт в самой иг
+ ре\, и это тоже хорошая причина. Чем поле
+ зно: Играть можно ради игры\, без чувств
+ а вины. Площадки: Instagram\, YouTube\, ВКонтакте.
   Язык: рус\, англ.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-85@gamer-se.github.io
-DTSTAMP:20261225T160000Z
-DTSTART;VALUE=DATE:20270324
-DTEND;VALUE=DATE:20270325
-SUMMARY:Презентация: Урок на 30 минут из одно
- й заметки
-DESCRIPTION:Что узнаю: Цель\, задание и провер
- ка должны говорить об одном умении. Чем 
- полезно: Схема для своего первого урока
- . Площадки: YouTube\, ВКонтакте\, Stepik. Язык: р
- ус\, англ.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:history-v2-86@gamer-se.github.io
-DTSTAMP:20261225T160000Z
-DTSTART;VALUE=DATE:20270325
-DTEND;VALUE=DATE:20270326
-SUMMARY:Карусель: Чему меня научили три ист
- очника
-DESCRIPTION:Что узнаю: Материал нужно показат
- ь по-разному и дать выбор\, как ответить.
-  Чем полезно: Урок поймут и те\, кто хуже 
- воспринимает текст. Площадки: Instagram\, ВК
- онтакте\, GitBook. Язык: рус\, англ.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:history-v2-87@gamer-se.github.io
-DTSTAMP:20261225T160000Z
-DTSTART;VALUE=DATE:20270326
-DTEND;VALUE=DATE:20270327
-SUMMARY:Заметка: Вырезал половину урока
-DESCRIPTION:Что узнаю: Если часть не ведёт к ц
- ели\, она мешает. Чем полезно: Короткий у
- рок\, который досмотрят. Площадки: Instagram\
- , YouTube\, ВКонтакте. Язык: рус\, англ.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:history-v2-88@gamer-se.github.io
+UID:history-v2-104@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
@@ -1198,7 +1406,7 @@ DESCRIPTION:Что узнаю: Личная тема без урока.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-89@gamer-se.github.io
+UID:history-v2-105@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
@@ -1211,10 +1419,650 @@ DESCRIPTION:Что узнаю: Итог самопроверки: ско
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-90@gamer-se.github.io
+UID:history-v2-106@gamer-se.github.io
 DTSTAMP:20261225T160000Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
+SUMMARY:Заметка: Минута моего ответа на анг
+ лийском
+DESCRIPTION:Что узнаю: В устной части 11 задани
+ й примерно на 8 минут. Чем полезно: Поймё
+ те\, к какому темпу готовиться. Площадки
+ : Instagram\, YouTube\, ВКонтакте. Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-107@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Презентация: Как устроен TOEFL и с чег
+ о начать
+DESCRIPTION:Что узнаю: Четыре раздела\, задани
+ я подстраиваются под ответы\, оценка от 
+ 1 до 6. Чем полезно: Не будете готовиться 
+ к старой версии экзамена. Площадки: YouTube
+ \, ВКонтакте\, Stepik. Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-108@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Карусель: Бесплатные материалы для 
+ подготовки
+DESCRIPTION:Что узнаю: Что дают ETS и университ
+ ет Пердью без оплаты. Чем полезно: Начнё
+ те без покупки курса. Площадки: Instagram\, В
+ Контакте\, GitBook. Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-109@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Заметка: Письмо на экзамене: три вид
+ а заданий
+DESCRIPTION:Что узнаю: Собрать предложение\, н
+ аписать письмо\, ответить в обсуждении. 
+ Чем полезно: Потренируете то\, что дейст
+ вительно спросят. Площадки: Instagram\, YouTube\,
+  ВКонтакте. Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-110@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Сторис: Полка с книгами
+DESCRIPTION:Что узнаю: Личная тема без урока. 
+ Чем полезно: Видно\, как учёба помещаетс
+ я в обычную жизнь. Площадки: Instagram\, ВКон
+ такте. Язык: рус.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-111@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Текст недели: Что понял и где ошибся
+DESCRIPTION:Что узнаю: Итог самопроверки: ско
+ лько вспомнил без подсказок. Чем полезн
+ о: Можно пройти ту же неделю по тем же ис
+ точникам. Площадки: Substack\, GitBook\, Boosty. Язы
+ к: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-112@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Заметка: Одно письмо\, две версии
+DESCRIPTION:Что узнаю: Второй вариант после р
+ азбора ошибок показывает\, чему я научи
+ лся. Чем полезно: Приём для любого текст
+ а на чужом языке. Площадки: Instagram\, YouTube\, 
+ ВКонтакте. Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-113@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Презентация: Письмо и слова для экз
+ амена
+DESCRIPTION:Что узнаю: Общий балл TOEFL считают 
+ как среднее четырёх частей с округлени
+ ем до половины. Чем полезно: Поймёте\, ка
+ кая часть тянет результат вниз. Площадк
+ и: YouTube\, ВКонтакте\, Stepik. Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-114@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Карусель: Какие слова учить первыми
+DESCRIPTION:Что узнаю: Oxford 3000 собирает основн
+ ые слова уровней от A1 до B2. Чем полезно: 
+ Не потратите время на редкие слова. Пло
+ щадки: Instagram\, ВКонтакте\, GitBook. Язык: рус\,
+  англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-115@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Заметка: Проходного балла нет
+DESCRIPTION:Что узнаю: ETS его не ставит\, требо
+ вание задаёт каждый вуз. Чем полезно: Уз
+ наете цель до подготовки\, а не после. Пл
+ ощадки: Instagram\, YouTube\, ВКонтакте. Язык: рус
+ \, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-116@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Сторис: Прогулка без телефона
+DESCRIPTION:Что узнаю: Личная тема без урока. 
+ Чем полезно: Видно\, как учёба помещаетс
+ я в обычную жизнь. Площадки: Instagram\, ВКон
+ такте. Язык: рус.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-117@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Текст недели: Что понял и где ошибся
+DESCRIPTION:Что узнаю: Итог самопроверки: ско
+ лько вспомнил без подсказок. Чем полезн
+ о: Можно пройти ту же неделю по тем же ис
+ точникам. Площадки: Substack\, GitBook\, Boosty. Язы
+ к: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-118@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:Заметка: Что видно о компании беспл
+ атно
+DESCRIPTION:Что узнаю: Налоговая показывает р
+ уководителя\, адрес\, участие в других ф
+ ирмах и запреты. Чем полезно: Проверите 
+ работодателя до выхода на работу. Площа
+ дки: Instagram\, YouTube\, ВКонтакте. Язык: рус\, а
+ нгл.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-119@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Презентация: Проверяю компанию по о
+ ткрытым данным
+DESCRIPTION:Что узнаю: Порядок проверки: выпи
+ ска\, «Прозрачный бизнес»\, платформа Ба
+ нка России\, вывод с датой. Чем полезно: 
+ Готовый порядок действий перед договор
+ ом. Площадки: YouTube\, ВКонтакте\, Stepik. Язык:
+  рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-120@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Карусель: Реестры\, где проверяют ко
+ мпанию
+DESCRIPTION:Что узнаю: Какой вопрос задавать 
+ каждому государственному сервису. Чем 
+ полезно: Не нужно платить за сведения\, 
+ которые открыты. Площадки: Instagram\, ВКонт
+ акте\, GitBook. Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-121@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Заметка: Читаю выписку из ЕГРЮЛ
+DESCRIPTION:Что узнаю: Где в выписке директор\
+ , адрес и отметки о недостоверности. Чем
+  полезно: Заметите тревожный признак са
+ ми. Площадки: Instagram\, YouTube\, ВКонтакте. Язы
+ к: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-122@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Сторис: Чай и список дел
+DESCRIPTION:Что узнаю: Личная тема без урока. 
+ Чем полезно: Видно\, как учёба помещаетс
+ я в обычную жизнь. Площадки: Instagram\, ВКон
+ такте. Язык: рус.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-123@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Текст недели: Что понял и где ошибся
+DESCRIPTION:Что узнаю: Итог самопроверки: ско
+ лько вспомнил без подсказок. Чем полезн
+ о: Можно пройти ту же неделю по тем же ис
+ точникам. Площадки: Substack\, GitBook\, Boosty. Язы
+ к: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-124@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Заметка: Прибыль есть\, а денег нет
+DESCRIPTION:Что узнаю: Прибыль и деньги на счё
+ те показывают в разных отчётах. Чем пол
+ езно: Не примете прибыль за запас денег.
+  Площадки: Instagram\, YouTube\, ВКонтакте. Язык: 
+ рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-125@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Презентация: Читаю отчётность комп
+ ании
+DESCRIPTION:Что узнаю: Баланс показывает поло
+ жение на дату\, отчёт о результатах пока
+ зывает доходы и расходы. Чем полезно: По
+ ймёте главное за десять минут. Площадки
+ : YouTube\, ВКонтакте\, Stepik. Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-126@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Карусель: Где взять отчётность бесп
+ латно
+DESCRIPTION:Что узнаю: На сайте ФНС её находят
+  по названию или ИНН. Чем полезно: Посмо
+ трите на работодателя или партнёра до д
+ оговора. Площадки: Instagram\, ВКонтакте\, GitBo
+ ok. Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-127@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:Заметка: Чьей отчётности нет в базе
+DESCRIPTION:Что узнаю: Бюджетные и религиозны
+ е организации не обязаны её туда сдават
+ ь. Чем полезно: Не примете пустой поиск 
+ за тревожный признак. Площадки: Instagram\, Yo
+ uTube\, ВКонтакте. Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-128@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Сторис: Музыка для работы
+DESCRIPTION:Что узнаю: Личная тема без урока. 
+ Чем полезно: Видно\, как учёба помещаетс
+ я в обычную жизнь. Площадки: Instagram\, ВКон
+ такте. Язык: рус.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-129@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Текст недели: Что понял и где ошибся
+DESCRIPTION:Что узнаю: Итог самопроверки: ско
+ лько вспомнил без подсказок. Чем полезн
+ о: Можно пройти ту же неделю по тем же ис
+ точникам. Площадки: Substack\, GitBook\, Boosty. Язы
+ к: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-130@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:Заметка: Почему всех не проверяют о
+ динаково
+DESCRIPTION:Что узнаю: Меры должны быть сораз
+ мерны риску. Чем полезно: Поймёте\, поче
+ му банк спрашивает одного подробнее\, ч
+ ем другого. Площадки: Instagram\, YouTube\, ВКонт
+ акте. Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-131@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Презентация: Риск-ориентированный 
+ подход
+DESCRIPTION:Что узнаю: При низком риске FATF поо
+ щряет упрощённые меры. Чем полезно: Осн
+ ова для собеседования в комплаенс. Площ
+ адки: YouTube\, ВКонтакте\, Stepik. Язык: рус\, ан
+ гл.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-132@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Карусель: Документы\, с которых начи
+ нают в комплаенсе
+DESCRIPTION:Что узнаю: Рекомендации FATF обновл
+ яли в июне 2026 года\, поэтому важна дата р
+ едакции. Чем полезно: Не сошлётесь на ст
+ арую версию. Площадки: Instagram\, ВКонтакте\
+ , GitBook. Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-133@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Заметка: Ложная тревога: чем она вре
+ дит
+DESCRIPTION:Что узнаю: Лишняя проверка мешает
+  честному клиенту и отнимает силы у нас
+ тоящего риска. Чем полезно: Сможете объ
+ яснить\, почему «проверять всех» не вых
+ од. Площадки: Instagram\, YouTube\, ВКонтакте. Язы
+ к: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-134@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Сторис: Как я планирую воскресенье
+DESCRIPTION:Что узнаю: Личная тема без урока. 
+ Чем полезно: Видно\, как учёба помещаетс
+ я в обычную жизнь. Площадки: Instagram\, ВКон
+ такте. Язык: рус.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-135@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Текст недели: Что понял и где ошибся
+DESCRIPTION:Что узнаю: Итог самопроверки: ско
+ лько вспомнил без подсказок. Чем полезн
+ о: Можно пройти ту же неделю по тем же ис
+ точникам. Площадки: Substack\, GitBook\, Boosty. Язы
+ к: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-136@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:Заметка: Цель урока одной фразой
+DESCRIPTION:Что узнаю: Цель начинается с «уче
+ ник сможет» и глагола действия. Чем пол
+ езно: Поймёте\, стоит ли тратить время н
+ а курс. Площадки: Instagram\, YouTube\, ВКонтакте.
+  Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-137@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Презентация: Урок на 30 минут из одно
+ й заметки
+DESCRIPTION:Что узнаю: Цель\, задание и провер
+ ка должны говорить об одном умении. Чем 
+ полезно: Схема для своего первого урока
+ . Площадки: YouTube\, ВКонтакте\, Stepik. Язык: р
+ ус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-138@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Карусель: Чему меня научили три ист
+ очника
+DESCRIPTION:Что узнаю: Материал нужно показат
+ ь по-разному и дать выбор\, как ответить.
+  Чем полезно: Урок поймут и те\, кто хуже 
+ воспринимает текст. Площадки: Instagram\, ВК
+ онтакте\, GitBook. Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-139@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:Заметка: Вырезал половину урока
+DESCRIPTION:Что узнаю: Если часть не ведёт к ц
+ ели\, она мешает. Чем полезно: Короткий у
+ рок\, который досмотрят. Площадки: Instagram\
+ , YouTube\, ВКонтакте. Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-140@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Сторис: Любимая карта из игры
+DESCRIPTION:Что узнаю: Личная тема без урока. 
+ Чем полезно: Видно\, как учёба помещаетс
+ я в обычную жизнь. Площадки: Instagram\, ВКон
+ такте. Язык: рус.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-141@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Текст недели: Что понял и где ошибся
+DESCRIPTION:Что узнаю: Итог самопроверки: ско
+ лько вспомнил без подсказок. Чем полезн
+ о: Можно пройти ту же неделю по тем же ис
+ точникам. Площадки: Substack\, GitBook\, Boosty. Язы
+ к: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-142@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Заметка: Молчу\, пока ученик ошибает
+ ся
+DESCRIPTION:Что узнаю: Ошибка показывает слаб
+ ое место урока\, а не ученика. Чем полезн
+ о: Увидите\, что исправить в своём объяс
+ нении. Площадки: Instagram\, YouTube\, ВКонтакте. 
+ Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-143@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:Презентация: Проверяю урок на учени
+ ках
+DESCRIPTION:Что узнаю: Проверка по ходу учит\, 
+ проверка в конце измеряет. Чем полезно: 
+ Поймёте\, когда нужна оценка\, а когда со
+ вет. Площадки: YouTube\, ВКонтакте\, Stepik. Язы
+ к: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-144@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Карусель: Нейросеть в уроке: подска
+ зка или ответ
+DESCRIPTION:Что узнаю: В опыте с готовыми отве
+ тами ученики хуже сдали экзамен без ИИ. 
+ Чем полезно: Дадите ученику помощь\, кот
+ орая не мешает учиться. Площадки: Instagram\,
+  ВКонтакте\, GitBook. Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-145@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:Заметка: Три правки после трёх чело
+ век
+DESCRIPTION:Что узнаю: Повторяющаяся ошибка в
+ ажнее единичной. Чем полезно: Не будете 
+ переписывать урок из-за одного отзыва. 
+ Площадки: Instagram\, YouTube\, ВКонтакте. Язык: р
+ ус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-146@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Сторис: Старый конспект и новый
+DESCRIPTION:Что узнаю: Личная тема без урока. 
+ Чем полезно: Видно\, как учёба помещаетс
+ я в обычную жизнь. Площадки: Instagram\, ВКон
+ такте. Язык: рус.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-147@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Текст недели: Что понял и где ошибся
+DESCRIPTION:Что узнаю: Итог самопроверки: ско
+ лько вспомнил без подсказок. Чем полезн
+ о: Можно пройти ту же неделю по тем же ис
+ точникам. Площадки: Substack\, GitBook\, Boosty. Язы
+ к: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-148@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Заметка: С чего не надо начинать
+DESCRIPTION:Что узнаю: Для первой пробы берут 
+ небольшую задачу с низким риском. Чем п
+ олезно: Ошибка обойдётся дёшево. Площад
+ ки: Instagram\, YouTube\, ВКонтакте. Язык: рус\, ан
+ гл.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-149@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:Презентация: Выбираю процесс для пр
+ обы ИИ
+DESCRIPTION:Что узнаю: До начала записывают ц
+ ель\, ответственного и условие остановк
+ и. Чем полезно: Готовый план разговора с
+  руководителем. Площадки: YouTube\, ВКонтак
+ те\, Stepik. Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-150@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Карусель: Десять принципов работы с
+  ИИ
+DESCRIPTION:Что узнаю: Знать ограничения\, ост
+ авлять решение за человеком\, брать под
+ ходящий инструмент. Чем полезно: Список
+  вопросов к любому проекту. Площадки: Inst
+ agram\, ВКонтакте\, GitBook. Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-151@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:Заметка: Проба незаметно стала рабо
+ той
+DESCRIPTION:Что узнаю: Аудиторы предупреждаю
+ т: без контроля проба сама превращается
+  в постоянный процесс. Чем полезно: Пост
+ авите дату\, когда надо решить: дальше и
+ ли стоп. Площадки: Instagram\, YouTube\, ВКонтакт
+ е. Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-152@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Сторис: Вид из окна в мае
+DESCRIPTION:Что узнаю: Личная тема без урока. 
+ Чем полезно: Видно\, как учёба помещаетс
+ я в обычную жизнь. Площадки: Instagram\, ВКон
+ такте. Язык: рус.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-153@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Текст недели: Что понял и где ошибся
+DESCRIPTION:Что узнаю: Итог самопроверки: ско
+ лько вспомнил без подсказок. Чем полезн
+ о: Можно пройти ту же неделю по тем же ис
+ точникам. Площадки: Substack\, GitBook\, Boosty. Язы
+ к: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-v2-154@gamer-se.github.io
+DTSTAMP:20261225T160000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
 SUMMARY:Заметка: Кажется быстрее или правда
   быстрее
 DESCRIPTION:Что узнаю: В опыте METR 2025 года люди 
@@ -1226,10 +2074,10 @@ DESCRIPTION:Что узнаю: В опыте METR 2025 года люди
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-91@gamer-se.github.io
+UID:history-v2-155@gamer-se.github.io
 DTSTAMP:20261225T160000Z
-DTSTART;VALUE=DATE:20270331
-DTEND;VALUE=DATE:20270401
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
 SUMMARY:Презентация: Замер до и после внедр
  ения ИИ
 DESCRIPTION:Что узнаю: Повтор опыта в 2026 году 
@@ -1241,11 +2089,11 @@ DESCRIPTION:Что узнаю: Повтор опыта в 2026 году
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-92@gamer-se.github.io
+UID:history-v2-156@gamer-se.github.io
 DTSTAMP:20261225T160000Z
-DTSTART;VALUE=DATE:20270401
-DTEND;VALUE=DATE:20270402
-SUMMARY:Карусель: 12 недель: все источники и 
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Карусель: 20 недель: все источники и 
  ссылки
 DESCRIPTION:Что узнаю: Какие источники помогл
  и\, а какие оказались лишними. Чем полез
@@ -1255,10 +2103,10 @@ DESCRIPTION:Что узнаю: Какие источники помогл
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-93@gamer-se.github.io
+UID:history-v2-157@gamer-se.github.io
 DTSTAMP:20261225T160000Z
-DTSTART;VALUE=DATE:20270402
-DTEND;VALUE=DATE:20270403
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
 SUMMARY:Заметка: Когда нейросеть не нужна
 DESCRIPTION:Что узнаю: NIST советует сначала ре
  шить\, стоит ли вообще внедрять систему.
@@ -1268,11 +2116,11 @@ DESCRIPTION:Что узнаю: NIST советует сначала ре
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-94@gamer-se.github.io
+UID:history-v2-158@gamer-se.github.io
 DTSTAMP:20261225T160000Z
-DTSTART;VALUE=DATE:20270403
-DTEND;VALUE=DATE:20270404
-SUMMARY:Сторис: Чему научился за 12 недель
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Сторис: Чему научился за 20 недель
 DESCRIPTION:Что узнаю: Личная тема без урока. 
  Чем полезно: Видно\, как учёба помещаетс
  я в обычную жизнь. Площадки: Instagram\, ВКон
@@ -1280,10 +2128,10 @@ DESCRIPTION:Что узнаю: Личная тема без урока.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:history-v2-95@gamer-se.github.io
+UID:history-v2-159@gamer-se.github.io
 DTSTAMP:20261225T160000Z
-DTSTART;VALUE=DATE:20270404
-DTEND;VALUE=DATE:20270405
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
 SUMMARY:Текст недели: Что понял и где ошибся
 DESCRIPTION:Что узнаю: Итог самопроверки: ско
  лько вспомнил без подсказок. Чем полезн
