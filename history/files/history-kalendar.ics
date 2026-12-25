@@ -1,0 +1,849 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gamer-se.github.io//history//RU
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Мой путь к профессиям
+BEGIN:VEVENT
+UID:history-0@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Заметка: Одна задача\, два запроса\, 
+ два ответа
+DESCRIPTION:Неделя 1. Наставник по нейросетям.
+  Площадки: Instagram\, YouTube\, ВКонтакте. Язык: 
+ рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-1@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Презентация: Как поставить задачу н
+ ейросети и проверить ответ
+DESCRIPTION:Неделя 1. Наставник по нейросетям.
+  Площадки: YouTube\, ВКонтакте\, Stepik. Язык: ру
+ с\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-2@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Карусель: 5 материалов о запросах к 
+ нейросети
+DESCRIPTION:Неделя 1. Наставник по нейросетям.
+  Площадки: Instagram\, ВКонтакте\, GitBook. Язык: 
+ рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-3@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Заметка: Как я поймал выдуманную сс
+ ылку
+DESCRIPTION:Неделя 1. Наставник по нейросетям.
+  Площадки: Instagram\, YouTube\, ВКонтакте. Язык: 
+ рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-4@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Сторис: Рабочий стол и план недели
+DESCRIPTION:Неделя 1. Наставник по нейросетям.
+  Площадки: Instagram\, ВКонтакте. Язык: рус.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-5@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Текст недели: Как поставить задачу 
+ нейросети и проверить ответ
+DESCRIPTION:Неделя 1. Наставник по нейросетям.
+  Площадки: Substack\, GitBook\, Boosty. Язык: рус\, ан
+ гл.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-6@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Заметка: Где в настройках отключить
+  обучение на чатах
+DESCRIPTION:Неделя 2. Наставник по нейросетям.
+  Площадки: Instagram\, YouTube\, ВКонтакте. Язык: 
+ рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-7@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Презентация: Какие данные нельзя от
+ давать нейросети
+DESCRIPTION:Неделя 2. Наставник по нейросетям.
+  Площадки: YouTube\, ВКонтакте\, Stepik. Язык: ру
+ с\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-8@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Карусель: 6 нейросетей: где настройк
+ и приватности
+DESCRIPTION:Неделя 2. Наставник по нейросетям.
+  Площадки: Instagram\, ВКонтакте\, GitBook. Язык: 
+ рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-9@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Заметка: Обезличиваю документ за дв
+ е минуты
+DESCRIPTION:Неделя 2. Наставник по нейросетям.
+  Площадки: Instagram\, YouTube\, ВКонтакте. Язык: 
+ рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-10@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Сторис: Что играет\, пока я учусь
+DESCRIPTION:Неделя 2. Наставник по нейросетям.
+  Площадки: Instagram\, ВКонтакте. Язык: рус.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-11@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Текст недели: Какие данные нельзя о
+ тдавать нейросети
+DESCRIPTION:Неделя 2. Наставник по нейросетям.
+  Площадки: Substack\, GitBook\, Boosty. Язык: рус\, ан
+ гл.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-12@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Заметка: Одна фраза\, которая выдаёт
+  обман
+DESCRIPTION:Неделя 3. Наставник по личной безо
+ пасности. Площадки: Instagram\, YouTube\, ВКонтак
+ те. Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-13@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Презентация: Мошеннический звонок: 
+ разбор по шагам
+DESCRIPTION:Неделя 3. Наставник по личной безо
+ пасности. Площадки: YouTube\, ВКонтакте\, Stepi
+ k. Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-14@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Карусель: Официальные страницы: куд
+ а сообщить о мошенниках
+DESCRIPTION:Неделя 3. Наставник по личной безо
+ пасности. Площадки: Instagram\, ВКонтакте\, Git
+ Book. Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-15@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Заметка: Проверяю компанию в реестр
+ е за минуту
+DESCRIPTION:Неделя 3. Наставник по личной безо
+ пасности. Площадки: Instagram\, YouTube\, ВКонтак
+ те. Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-16@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Сторис: Игра\, в которой отдыхаю
+DESCRIPTION:Неделя 3. Наставник по личной безо
+ пасности. Площадки: Instagram\, ВКонтакте. Яз
+ ык: рус.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-17@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Текст недели: Мошеннический звонок:
+  разбор по шагам
+DESCRIPTION:Неделя 3. Наставник по личной безо
+ пасности. Площадки: Substack\, GitBook\, Boosty. Язы
+ к: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-18@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Заметка: Что я нашёл на собственном 
+ сайте
+DESCRIPTION:Неделя 4. Наставник по личной безо
+ пасности. Площадки: Instagram\, YouTube\, ВКонтак
+ те. Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-19@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Презентация: Десять главных рисков 
+ сайта
+DESCRIPTION:Неделя 4. Наставник по личной безо
+ пасности. Площадки: YouTube\, ВКонтакте\, Stepi
+ k. Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-20@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Карусель: Список OWASP простыми слова
+ ми
+DESCRIPTION:Неделя 4. Наставник по личной безо
+ пасности. Площадки: Instagram\, ВКонтакте\, Git
+ Book. Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-21@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Заметка: Пароль\, ключ\, второй факто
+ р: в чём разница
+DESCRIPTION:Неделя 4. Наставник по личной безо
+ пасности. Площадки: Instagram\, YouTube\, ВКонтак
+ те. Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-22@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Сторис: Книга на этой неделе
+DESCRIPTION:Неделя 4. Наставник по личной безо
+ пасности. Площадки: Instagram\, ВКонтакте. Яз
+ ык: рус.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-23@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Текст недели: Десять главных рисков
+  сайта
+DESCRIPTION:Неделя 4. Наставник по личной безо
+ пасности. Площадки: Substack\, GitBook\, Boosty. Язы
+ к: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-24@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Заметка: Ошибка\, на которой я застр
+ ял
+DESCRIPTION:Неделя 5. Разработчик с ИИ. Площад
+ ки: Instagram\, YouTube\, ВКонтакте. Язык: рус\, ан
+ гл.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-25@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Презентация: Первое расширение для 
+ Chrome
+DESCRIPTION:Неделя 5. Разработчик с ИИ. Площад
+ ки: YouTube\, ВКонтакте\, Stepik. Язык: рус\, англ
+ .
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-26@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Карусель: Документация\, по которой 
+ я учусь
+DESCRIPTION:Неделя 5. Разработчик с ИИ. Площад
+ ки: Instagram\, ВКонтакте\, GitBook. Язык: рус\, ан
+ гл.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-27@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Заметка: Какие разрешения просит ра
+ сширение и зачем
+DESCRIPTION:Неделя 5. Разработчик с ИИ. Площад
+ ки: Instagram\, YouTube\, ВКонтакте. Язык: рус\, ан
+ гл.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-28@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Сторис: Дорога и подкаст
+DESCRIPTION:Неделя 5. Разработчик с ИИ. Площад
+ ки: Instagram\, ВКонтакте. Язык: рус.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-29@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Текст недели: Первое расширение для
+  Chrome
+DESCRIPTION:Неделя 5. Разработчик с ИИ. Площад
+ ки: Substack\, GitBook\, Boosty. Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-30@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Заметка: Вернул удалённый файл за 30 
+ секунд
+DESCRIPTION:Неделя 6. Разработчик с ИИ. Площад
+ ки: Instagram\, YouTube\, ВКонтакте. Язык: рус\, ан
+ гл.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-31@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Презентация: Git и публикация сайта б
+ ез сервера
+DESCRIPTION:Неделя 6. Разработчик с ИИ. Площад
+ ки: YouTube\, ВКонтакте\, Stepik. Язык: рус\, англ
+ .
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-32@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Карусель: Pro Git: с каких глав начать
+DESCRIPTION:Неделя 6. Разработчик с ИИ. Площад
+ ки: Instagram\, ВКонтакте\, GitBook. Язык: рус\, ан
+ гл.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-33@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Заметка: Как мой сайт выглядит на чу
+ жом телефоне
+DESCRIPTION:Неделя 6. Разработчик с ИИ. Площад
+ ки: Instagram\, YouTube\, ВКонтакте. Язык: рус\, ан
+ гл.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-34@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Сторис: Мой порядок в файлах
+DESCRIPTION:Неделя 6. Разработчик с ИИ. Площад
+ ки: Instagram\, ВКонтакте. Язык: рус.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-35@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Текст недели: Git и публикация сайта 
+ без сервера
+DESCRIPTION:Неделя 6. Разработчик с ИИ. Площад
+ ки: Substack\, GitBook\, Boosty. Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-36@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Заметка: 30 слов: сколько помню через
+  день
+DESCRIPTION:Неделя 7. Тренер по играм и памяти.
+  Площадки: Instagram\, YouTube\, ВКонтакте. Язык: 
+ рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-37@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Презентация: Запоминание с интерва
+ лами
+DESCRIPTION:Неделя 7. Тренер по играм и памяти.
+  Площадки: YouTube\, ВКонтакте\, Stepik. Язык: ру
+ с\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-38@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Карусель: Исследования о памяти\, ко
+ торые я прочитал
+DESCRIPTION:Неделя 7. Тренер по играм и памяти.
+  Площадки: Instagram\, ВКонтакте\, GitBook. Язык: 
+ рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-39@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Заметка: Карточка плохая и карточка
+  хорошая
+DESCRIPTION:Неделя 7. Тренер по играм и памяти.
+  Площадки: Instagram\, YouTube\, ВКонтакте. Язык: 
+ рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-40@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Сторис: Партия в шахматы
+DESCRIPTION:Неделя 7. Тренер по играм и памяти.
+  Площадки: Instagram\, ВКонтакте. Язык: рус.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-41@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Текст недели: Запоминание с интерва
+ лами
+DESCRIPTION:Неделя 7. Тренер по играм и памяти.
+  Площадки: Substack\, GitBook\, Boosty. Язык: рус\, ан
+ гл.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-42@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Заметка: Минута моего ответа на анг
+ лийском
+DESCRIPTION:Неделя 8. Репетитор к экзаменам на
+  английском. Площадки: Instagram\, YouTube\, ВКон
+ такте. Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-43@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Презентация: Как устроен TOEFL и с чег
+ о начать
+DESCRIPTION:Неделя 8. Репетитор к экзаменам на
+  английском. Площадки: YouTube\, ВКонтакте\, 
+ Stepik. Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-44@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Карусель: Бесплатные материалы от с
+ оставителей экзамена
+DESCRIPTION:Неделя 8. Репетитор к экзаменам на
+  английском. Площадки: Instagram\, ВКонтакте\
+ , GitBook. Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-45@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Заметка: Одна ошибка в эссе и как её 
+ исправить
+DESCRIPTION:Неделя 8. Репетитор к экзаменам на
+  английском. Площадки: Instagram\, YouTube\, ВКон
+ такте. Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-46@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Сторис: Слово недели на английском
+DESCRIPTION:Неделя 8. Репетитор к экзаменам на
+  английском. Площадки: Instagram\, ВКонтакте.
+  Язык: рус.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-47@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Текст недели: Как устроен TOEFL и с чег
+ о начать
+DESCRIPTION:Неделя 8. Репетитор к экзаменам на
+  английском. Площадки: Substack\, GitBook\, Boosty. Я
+ зык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-48@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Заметка: Три признака\, что компанию
+  стоит проверить
+DESCRIPTION:Неделя 9. Аналитик для банков и фи
+ нтеха. Площадки: Instagram\, YouTube\, ВКонтакте. 
+ Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-49@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Презентация: Проверяю компанию по о
+ ткрытым данным
+DESCRIPTION:Неделя 9. Аналитик для банков и фи
+ нтеха. Площадки: YouTube\, ВКонтакте\, Stepik. Я
+ зык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-50@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Карусель: Реестры\, где проверяют ко
+ мпанию
+DESCRIPTION:Неделя 9. Аналитик для банков и фи
+ нтеха. Площадки: Instagram\, ВКонтакте\, GitBook. 
+ Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-51@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Заметка: Читаю выписку из ЕГРЮЛ
+DESCRIPTION:Неделя 9. Аналитик для банков и фи
+ нтеха. Площадки: Instagram\, YouTube\, ВКонтакте. 
+ Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-52@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Сторис: Ошибка недели\, над которой 
+ смеюсь
+DESCRIPTION:Неделя 9. Аналитик для банков и фи
+ нтеха. Площадки: Instagram\, ВКонтакте. Язык: 
+ рус.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-53@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Текст недели: Проверяю компанию по 
+ открытым данным
+DESCRIPTION:Неделя 9. Аналитик для банков и фи
+ нтеха. Площадки: Substack\, GitBook\, Boosty. Язык: р
+ ус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-54@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Заметка: Почему риск нельзя свести 
+ к нулю
+DESCRIPTION:Неделя 10. Аналитик для банков и фи
+ нтеха. Площадки: Instagram\, YouTube\, ВКонтакте. 
+ Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-55@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Презентация: Риск-ориентированный 
+ подход
+DESCRIPTION:Неделя 10. Аналитик для банков и фи
+ нтеха. Площадки: YouTube\, ВКонтакте\, Stepik. Я
+ зык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-56@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Карусель: Документы\, с которых начи
+ нают в комплаенсе
+DESCRIPTION:Неделя 10. Аналитик для банков и фи
+ нтеха. Площадки: Instagram\, ВКонтакте\, GitBook. 
+ Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-57@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Заметка: Ложная тревога: чем она вре
+ дит
+DESCRIPTION:Неделя 10. Аналитик для банков и фи
+ нтеха. Площадки: Instagram\, YouTube\, ВКонтакте. 
+ Язык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-58@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Сторис: Как выглядит моя папка с чер
+ новиками
+DESCRIPTION:Неделя 10. Аналитик для банков и фи
+ нтеха. Площадки: Instagram\, ВКонтакте. Язык: 
+ рус.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-59@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Текст недели: Риск-ориентированный 
+ подход
+DESCRIPTION:Неделя 10. Аналитик для банков и фи
+ нтеха. Площадки: Substack\, GitBook\, Boosty. Язык: р
+ ус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-60@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Заметка: Вырезал половину урока\, и 
+ стало лучше
+DESCRIPTION:Неделя 11. Автор онлайн-курсов с ИИ
+ . Площадки: Instagram\, YouTube\, ВКонтакте. Язык: 
+ рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-61@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Презентация: Урок на 30 минут из одно
+ й заметки
+DESCRIPTION:Неделя 11. Автор онлайн-курсов с ИИ
+ . Площадки: YouTube\, ВКонтакте\, Stepik. Язык: р
+ ус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-62@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Карусель: Чему меня научили три бес
+ платных курса
+DESCRIPTION:Неделя 11. Автор онлайн-курсов с ИИ
+ . Площадки: Instagram\, ВКонтакте\, GitBook. Язык: 
+ рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-63@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Заметка: Записываю экран с первого 
+ дубля
+DESCRIPTION:Неделя 11. Автор онлайн-курсов с ИИ
+ . Площадки: Instagram\, YouTube\, ВКонтакте. Язык: 
+ рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-64@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Сторис: Съёмка изнутри: дубли
+DESCRIPTION:Неделя 11. Автор онлайн-курсов с ИИ
+ . Площадки: Instagram\, ВКонтакте. Язык: рус.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-65@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Текст недели: Урок на 30 минут из одн
+ ой заметки
+DESCRIPTION:Неделя 11. Автор онлайн-курсов с ИИ
+ . Площадки: Substack\, GitBook\, Boosty. Язык: рус\, ан
+ гл.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-66@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Заметка: Нейросеть сэкономила врем
+ я? Считаю
+DESCRIPTION:Неделя 12. Консультант по внедрени
+ ю ИИ. Площадки: Instagram\, YouTube\, ВКонтакте. Я
+ зык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-67@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Презентация: Замер до и после внедр
+ ения ИИ
+DESCRIPTION:Неделя 12. Консультант по внедрени
+ ю ИИ. Площадки: YouTube\, ВКонтакте\, Stepik. Язы
+ к: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-68@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Карусель: 12 недель: все файлы и ссыл
+ ки
+DESCRIPTION:Неделя 12. Консультант по внедрени
+ ю ИИ. Площадки: Instagram\, ВКонтакте\, GitBook. Я
+ зык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-69@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Заметка: Когда нейросеть не нужна
+DESCRIPTION:Неделя 12. Консультант по внедрени
+ ю ИИ. Площадки: Instagram\, YouTube\, ВКонтакте. Я
+ зык: рус\, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-70@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Сторис: Чему научился за 12 недель
+DESCRIPTION:Неделя 12. Консультант по внедрени
+ ю ИИ. Площадки: Instagram\, ВКонтакте. Язык: р
+ ус.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:history-71@gamer-se.github.io
+DTSTAMP:20261225T120000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Текст недели: Замер до и после внедр
+ ения ИИ
+DESCRIPTION:Неделя 12. Консультант по внедрени
+ ю ИИ. Площадки: Substack\, GitBook\, Boosty. Язык: рус
+ \, англ.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
