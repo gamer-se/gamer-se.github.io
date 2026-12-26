@@ -1,0 +1,24 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Передача слайдов</title>
+<p id="s">Загрузка слайдов…</p>
+<script>
+(async () => {
+  const q = new URLSearchParams(location.search);
+  const pref = q.get('p') === 'sites' ? 'sites' : 'plan';
+  const n = pref === 'sites' ? 9 : 10;
+  const files = [];
+  for (let i = 1; i <= n; i++) {
+    const name = pref + '-' + String(i).padStart(2, '0') + '.png';
+    files.push({ name, blob: await fetch(name).then(r => r.blob()) });
+  }
+  if (window.opener) {
+    window.opener.postMessage({ k: 'car', pref, files }, 'https://www.instagram.com');
+    document.getElementById('s').textContent = 'Слайды переданы: ' + n;
+    document.title = 'sent';
+  } else {
+    document.getElementById('s').textContent = 'Нет окна-получателя';
+  }
+})();
+</script>
