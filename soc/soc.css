@@ -21,3 +21,15 @@ body{overflow-x:clip}
 .more a{font-weight:700}.fn{font-size:13px;color:var(--mu)}
 a:focus-visible,.strip:focus-visible{outline:3px solid var(--link);outline-offset:3px}
 @media (max-width:520px){.hd{flex-direction:column;gap:16px}.hd img{width:80px;height:80px}}
+.meta{display:flex;gap:10px;align-items:baseline;margin:0;color:var(--mu);font-size:15px}.meta span{color:var(--kick);font-weight:700}
+.strip.st li{width:min(250px,62vw)}
+.kv .body{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);column-gap:28px;grid-template-rows:auto 1fr}
+.kv video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#000;border-radius:12px;grid-column:1}
+.kv .ai{grid-column:1;margin:8px 0 0;font-size:14px;color:var(--mu)}.kv .txt{grid-column:2;grid-row:1/3;margin-top:0}
+.txt a{overflow-wrap:anywhere}
+.filt{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.filt button{font:inherit;font-size:15px;min-height:44px;padding:8px 16px;border:1px solid var(--ln);border-radius:10px;background:none;color:var(--mu);cursor:pointer}
+.filt button:hover{color:var(--ink)}.filt button[aria-pressed=true]{background:var(--card);border-color:var(--gold);color:var(--ink);font-weight:700}
+.filt button:focus-visible,video:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+.feed[data-f="c"] .post:not(.kc),.feed[data-f="v"] .post:not(.kv),.feed[data-f="s"] .post:not(.ks){display:none}
+@media (max-width:620px){.kv .body{display:block}.kv video{max-width:300px}.kv .txt{margin-top:14px}}
