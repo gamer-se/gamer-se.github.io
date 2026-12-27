@@ -33,3 +33,6 @@ a:focus-visible,.strip:focus-visible{outline:3px solid var(--link);outline-offse
 .filt button:focus-visible,video:focus-visible{outline:3px solid var(--link);outline-offset:3px}
 .feed[data-f="c"] .post:not(.kc),.feed[data-f="v"] .post:not(.kv),.feed[data-f="s"] .post:not(.ks){display:none}
 @media (max-width:620px){.kv .body{display:block}.kv video{max-width:300px}.kv .txt{margin-top:14px}}
+.feed[data-f="soon"] .done{display:none}
+.soon .ft{margin-top:40px}.soon .post time{color:var(--ink);font-weight:700}
+.mini .soon .post:nth-of-type(n+4),.mini .done .post:nth-of-type(n+7){display:none}

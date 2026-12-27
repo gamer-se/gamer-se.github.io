@@ -1,8 +1,14 @@
-// Посты с data-at появляются на странице в своё время публикации
-document.querySelectorAll('.post[data-at]').forEach(function (p) {
+// Запланированный пост в своё время сам переезжает из «Скоро выйдет» наверх, к вышедшим
+document.querySelectorAll('.soon .post[data-at]').forEach(function (p) {
+  function out() {
+    var soon = p.parentNode;
+    p.querySelector('.when').remove();
+    soon.parentNode.querySelector('.done').prepend(p);
+    if (!soon.querySelector('.post')) soon.remove();
+  }
   var left = new Date(p.dataset.at) - Date.now();
-  if (left <= 0) p.hidden = false;
-  else if (left < 2e9) setTimeout(function () { p.hidden = false; }, left);
+  if (left <= 0) out();
+  else if (left < 2e9) setTimeout(out, left);
 });
 // Кнопки «Всё / Карточки / Видео / Сторис»
 document.querySelectorAll('.filt').forEach(function (f) {
