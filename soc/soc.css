@@ -1,0 +1,23 @@
+/* Соцсети Артура Ханта: карбон и оранжевый, как на карточках */
+:root{color-scheme:dark;--bg:#1a1a1c;--card:#242427;--ink:#f3f1ee;--mu:#b7b3ad;--ln:#3a393c;--gold:#ff7a1a;--goldink:#1a1108;--link:#ffa05c;--kick:#ff7a1a}
+body{overflow-x:clip}
+.top b a{color:inherit}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin:0 0 32px;scrollbar-width:thin}
+.tabs a{flex:none;padding:10px 14px;border:1px solid var(--ln);border-radius:10px;color:var(--mu);text-decoration:none;font-size:15px}
+.tabs a:hover{color:var(--ink)}.tabs a[aria-current]{background:var(--gold);border-color:var(--gold);color:var(--goldink);font-weight:700}
+.hd{margin:0;display:flex;gap:28px;align-items:flex-start}
+.hd img{flex:none;border-radius:50%;width:112px;height:112px}
+.hd h1{text-wrap:balance}.handle{margin:-8px 0 12px;color:var(--kick);font-weight:700;overflow-wrap:anywhere}
+.nets{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:12px}
+.nets a{display:flex;flex-direction:column;gap:4px;height:100%;background:var(--card);border:1px solid var(--ln);border-radius:14px;padding:18px 20px;text-decoration:none;color:var(--ink)}
+.nets a:hover{border-color:var(--gold)}
+.nets .n{font:700 26px/1.1 "Fira XC","Fira Sans",sans-serif}.nets .h{color:var(--kick);font-weight:700;font-size:15px;overflow-wrap:anywhere}.nets .l{color:var(--mu);font-size:15px;margin-top:4px}
+.post{padding:32px 0;border-top:1px solid var(--ln)}
+.post h2{margin:4px 0 18px;text-wrap:balance}.post time{color:var(--mu);font-size:15px}
+.strip{list-style:none;display:flex;gap:12px;margin:0;padding:0 0 12px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-color:var(--gold) var(--card);scrollbar-width:thin}
+.strip li{flex:none;width:min(320px,78vw);scroll-snap-align:start}
+.strip img{display:block;width:100%;height:auto;border-radius:10px}
+.txt{max-width:42em;margin-top:10px}.txt p{margin:0 0 10px}
+.more a{font-weight:700}.fn{font-size:13px;color:var(--mu)}
+a:focus-visible,.strip:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+@media (max-width:520px){.hd{flex-direction:column;gap:16px}.hd img{width:80px;height:80px}}
